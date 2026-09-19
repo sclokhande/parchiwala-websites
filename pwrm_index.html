@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parchiwala - RM | Ultra-Fast Offline Restaurant Management & POS System</title>
+  <meta name="description" content="Parchiwala - RM (Restaurant Manager) is an ultra-fast, 100% offline restaurant POS with local Wi-Fi multi-device sync, visual table layouts, instant KOT generation, Bluetooth and Wi-Fi thermal printing, and zero monthly subscriptions.">
+  <meta name="keywords" content="Restaurant POS, Offline POS, Table Management, KOT Printer, Thermal Receipt, Cafe Billing, QSR POS, Restaurant Management System">
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Parchiwala - RM | Offline Restaurant POS & Table Management">
+  <meta property="og:description" content="Local Wi-Fi Multi-Device POS with zero cloud lag and zero monthly subscription fees. Built for high-volume restaurants, cafes, and bars.">
+  <meta property="og:image" content="pwrm_logo_banner.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="icon" type="image/png" href="pwrm_logo_emblem.png">
+  <link rel="stylesheet" href="pwrm_style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. Navigation Bar
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <img src="pwrm_logo_emblem.png" alt="Parchiwala RM Emblem" class="nav-logo-icon">
+        <span class="nav-logo-text">Parchi<span class="highlight-amber">wala</span><span class="nav-badge-rm">RM</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#multidevice" class="nav-link">Multi-Device Sync</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#simulator" class="nav-link">Live Simulator</a>
+        <a href="#hardware" class="nav-link">Hardware</a>
+        <a href="#comparison" class="nav-link">ROI vs Cloud</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <button class="btn btn-primary btn-sm trigger-demo-modal">Book Live Demo</button>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. Hero Section
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          <span>100% Offline • Local Wi-Fi Router Sync • ₹0 Monthly Fees</span>
+        </div>
+
+        <h1 class="hero-title">
+          The Restaurant POS That <span class="gradient-text">Never Slows Down.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Eliminate cloud lag and peak-hour crashes. <b>Parchiwala RM</b> synchronizes your Counter Billing Master and Captain Waiter tablets in real time over local Wi-Fi. Visual table floor plans, instant KOTs, and wireless thermal receipts with zero internet required.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#simulator" class="btn btn-primary">⚡ Try Live Simulator</a>
+          <button class="btn btn-secondary trigger-demo-modal">Request Free Trial APK</button>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-val">&lt; 1.2s</span>
+            <span class="metric-label">Table-to-KOT Dispatch</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">100%</span>
+            <span class="metric-label">Local SQLite Offline Engine</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">₹0</span>
+            <span class="metric-label">Perpetual License / No Rent</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">58/80mm</span>
+            <span class="metric-label">Bluetooth and Wi-Fi ESC/POS Thermal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Live Restaurant POS Terminal Mockup -->
+      <div class="hero-mockup-wrapper">
+        <div class="pos-frame">
+          <div class="pos-frame-header">
+            <div class="pos-terminal-name">
+              <span>🖥️ Master Terminal</span>
+              <span style="font-weight: normal; font-size: 0.8rem; color: #94a3b8;">(Billing Counter)</span>
+            </div>
+            <div class="pos-status-pill">● Local Wi-Fi Connected</div>
+          </div>
+
+          <!-- Mini Table Layout -->
+          <div class="pos-mini-table-grid">
+            <div class="pos-table-card">
+              <span class="pos-table-num">Table 1</span>
+              <span class="pos-table-state avail">Available</span>
+            </div>
+            <div class="pos-table-card">
+              <span class="pos-table-num">Table 2</span>
+              <span class="pos-table-state occ">Occupied</span>
+            </div>
+            <div class="pos-table-card active">
+              <span class="pos-table-num">Table 3</span>
+              <span class="pos-table-state occ">Active Order</span>
+            </div>
+            <div class="pos-table-card">
+              <span class="pos-table-num">Table 4</span>
+              <span class="pos-table-state bill">Billed</span>
+            </div>
+            <div class="pos-table-card">
+              <span class="pos-table-num">Table 5</span>
+              <span class="pos-table-state avail">Available</span>
+            </div>
+            <div class="pos-table-card">
+              <span class="pos-table-num">Takeaway</span>
+              <span class="pos-table-state bill">Packing</span>
+            </div>
+          </div>
+
+          <!-- Mini Active Order -->
+          <div class="pos-mini-order">
+            <div style="font-size: 0.8rem; font-weight: 700; margin-bottom: 8px; color: #ff5a1f;">
+              <span id="hero-order-table-title">TABLE 3 • DINE-IN (4 GUESTS)</span>
+            </div>
+            <div class="pos-order-row">
+              <span>2x Butter Chicken (Boneless)</span>
+              <span>₹680</span>
+            </div>
+            <div class="pos-order-row">
+              <span>4x Butter Garlic Naan</span>
+              <span>₹260</span>
+            </div>
+            <div class="pos-order-row">
+              <span>2x Fresh Lime Soda (Sweet)</span>
+              <span>₹160</span>
+            </div>
+            <div class="pos-order-row total">
+              <span>Grand Total (incl. GST):</span>
+              <span>₹1,155</span>
+            </div>
+          </div>
+
+          <div id="hero-terminal-feedback" style="display: none; background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; color: #10b981; font-size: 0.75rem; text-align: center; padding: 6px; border-radius: 8px; margin-top: 10px; font-weight: 600;"></div>
+          <div class="pos-action-btns">
+            <button class="btn btn-secondary btn-sm" id="hero-btn-kot" style="font-size: 0.8rem;">🍳 Dispatch KOT</button>
+            <button class="btn btn-primary btn-sm" id="hero-btn-bill" style="font-size: 0.8rem;">🖨️ Print Receipt</button>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. Local Wi-Fi Multi-Device Architecture Section
+       ======================================================================== -->
+  <section class="multidevice-section" id="multidevice">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Zero-Cloud Local Sync</span>
+        <h2 class="section-title">Multi-Device Synchronization Over Local Wi-Fi</h2>
+        <p class="section-subtitle">
+          No internet bills. No telecom downtime. Your waitstaff takes orders on tablets table-side, and bills reflect instantly on the cashier counter.
+        </p>
+      </div>
+
+      <div class="sync-architecture-card">
+        <div class="sync-grid">
+          <!-- Master Counter POS -->
+          <div class="sync-node">
+            <div class="sync-node-icon master">🖥️</div>
+            <h4>Master POS Terminal</h4>
+            <p>Cashier counter terminal. Runs the local SQLite database, settles bills, prints receipts, and monitors sales.</p>
+          </div>
+
+          <!-- Local Router Connector -->
+          <div class="sync-connector">
+            <span class="sync-badge">LAN Synchronizer</span>
+            <div class="sync-wifi-waves"></div>
+            <div class="sync-node-icon router">📡</div>
+            <div style="font-weight: 700; font-size: 0.95rem;">Standard Wi-Fi Router</div>
+            <div style="font-size: 0.8rem; color: #94a3b8;">Zero Internet Required • LAN Only</div>
+            <div class="sync-wifi-waves"></div>
+          </div>
+
+          <!-- Waiter Captain Terminals -->
+          <div class="sync-node">
+            <div class="sync-node-icon captain">📱</div>
+            <h4>Waiter Captain Devices</h4>
+            <p>Table-side order taking on smartphones or Android tablets. Sends KOTs straight to kitchen and updates tables.</p>
+          </div>
+        </div>
+
+        <div class="sync-highlight-banner">
+          <div>
+            <strong style="color: #fff; font-size: 1.05rem;">Why local Wi-Fi beats cloud-based POS:</strong>
+            <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 4px;">
+              Cloud POS platforms freeze when internet drops during busy weekend evenings. Parchiwala RM keeps running at full speed without a single hitch.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm trigger-demo-modal">See Architecture Demo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. Comprehensive Features Grid
+       ======================================================================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Engineered for Food & Beverage</span>
+        <h2 class="section-title">Everything Your Restaurant Needs to Run Smoothly</h2>
+        <p class="section-subtitle">Designed from the ground up to solve daily bottlenecks in fast-paced dining operations.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🍽️</div>
+          <h3>Visual Table & Floor Plan</h3>
+          <p>Color-coded live status for every table (Available, Occupied, Billed, Reserved). Merge tables for large parties, transfer items, and handle quick split checks.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">Live Floor Map</span>
+            <span class="feature-pill">Table Merge/Split</span>
+            <span class="feature-pill">Order Transfer</span>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🍳</div>
+          <h3>Instant KOT Routing</h3>
+          <p>Send tickets straight to the kitchen within a second of table ordering. Support for kitchen modifiers (e.g. less spicy, no onion) and station-wise sorting.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">Station Routing</span>
+            <span class="feature-pill">Cooking Notes</span>
+            <span class="feature-pill">KOT Reprinting</span>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🖨️</div>
+          <h3>Wireless Bluetooth and Wi-Fi Thermal Printing</h3>
+          <p>Direct SPP RFCOMM pairing with standard 58mm and 80mm ESC/POS printers. Prints clean bills with custom restaurant headers, GSTIN, and QR codes in under 3 seconds.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">Bluetooth & Wi-Fi</span>
+            <span class="feature-pill">58mm & 80mm</span>
+            <span class="feature-pill">Instant Print</span>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">💳</div>
+          <h3>Multi-Mode Checkout & Dynamic UPI</h3>
+          <p>Accept Cash, Card, and Dynamic UPI QR codes directly on invoices. Automated GST itemization (5% Restaurant GST), service charges, and customer discounts.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">UPI QR Code</span>
+            <span class="feature-pill">Split Payments</span>
+            <span class="feature-pill">GST Compliant</span>
+          </div>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">📊</div>
+          <h3>Sales Analytics & Day-End Audits</h3>
+          <p>Reconcile cash registers at closing time. Review top-selling dishes, category velocity, payment breakdowns, and export professional PDF sales summaries.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">PDF Audit Reports</span>
+            <span class="feature-pill">Day-End Closing</span>
+            <span class="feature-pill">Item Velocity</span>
+          </div>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🔒</div>
+          <h3>100% Offline SQLite Privacy</h3>
+          <p>Your sales records, customer phone numbers, and recipes stay strictly on your local hardware. Complete data independence with one-tap encrypted backups.</p>
+          <div class="feature-pills">
+            <span class="feature-pill">Local SQLite</span>
+            <span class="feature-pill">Zero Data Mining</span>
+            <span class="feature-pill">Offline Backups</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. Interactive Live POS & Thermal Receipt Simulator
+       ======================================================================== -->
+  <section class="simulator-section" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Experience</span>
+        <h2 class="section-title">Try the Live POS & Thermal Receipt Simulator</h2>
+        <p class="section-subtitle">Pick a table, tap dishes to build an order, and watch the thermal slip generate live.</p>
+      </div>
+
+      <div class="simulator-container">
+        <div class="simulator-grid">
+          <!-- Left Panel: Menu & Table Selector -->
+          <div class="sim-left-panel">
+            <div>
+              <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; color: #ff5a1f; margin-bottom: 8px;">
+                1. Select Active Table
+              </div>
+              <div class="sim-table-selector">
+                <button class="sim-table-btn" data-table="Table 1">Table 1</button>
+                <button class="sim-table-btn" data-table="Table 2">Table 2</button>
+                <button class="sim-table-btn" data-table="Table 3">Table 3</button>
+                <button class="sim-table-btn active" data-table="Table 4">Table 4</button>
+                <button class="sim-table-btn" data-table="Table 5">Table 5</button>
+                <button class="sim-table-btn" data-table="Takeaway #12">Takeaway</button>
+              </div>
+            </div>
+
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; color: #ff5a1f;">
+                  2. Tap Dishes to Add
+                </div>
+                <button id="sim-btn-clear" style="background: none; border: none; color: #94a3b8; font-size: 0.8rem; cursor: pointer; text-decoration: underline;">
+                  Clear Cart
+                </button>
+              </div>
+              <div class="sim-menu-grid" id="sim-menu-grid">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Panel: Live Thermal Paper Preview -->
+          <div class="sim-right-panel">
+            <div id="sim-action-toast" class="sim-toast-banner"></div>
+            <div class="sim-controls-bar">
+              <button class="btn btn-primary btn-sm" id="sim-btn-bill">🖨️ Customer Bill (80mm)</button>
+              <button class="btn btn-secondary btn-sm" id="sim-btn-kot">🍳 Kitchen KOT</button>
+            </div>
+
+            <div id="sim-receipt-display">
+              <!-- Rendered via JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. Hardware Compatibility
+       ======================================================================== -->
+  <section class="hardware-section" id="hardware">
+    <div class="container hardware-grid">
+      <div class="hardware-img-card">
+        <div class="hardware-glow"></div>
+        <img src="pwrm_thermal_printer.png" alt="Parchiwala Thermal Printer" style="position: relative; z-index: 2; max-height: 380px;">
+      </div>
+
+      <div class="hardware-info">
+        <span class="section-tag">Zero Vendor Lock-In</span>
+        <h2 class="section-title">Use Any Standard Bluetooth and Wi-Fi Thermal Printer</h2>
+        <p class="section-subtitle">
+          Don't get forced into buying overpriced proprietary hardware. <b>Parchiwala RM</b> works seamlessly with your existing devices.
+        </p>
+
+        <div class="hardware-specs-list">
+          <div class="spec-item">
+            <div class="spec-check">✓</div>
+            <div>
+              <strong>Bluetooth and Wi-Fi Network Connectivity</strong>
+              <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 2px;">Connect seamlessly via paired Bluetooth or over your local Wi-Fi network. The app detects thermal printers instantly with 0ms delay.</p>
+            </div>
+          </div>
+
+          <div class="spec-item">
+            <div class="spec-check">✓</div>
+            <div>
+              <strong>Supports 58mm & 80mm Paper Widths</strong>
+              <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 2px;">Select between 32-column compact KOT slips or full 48-column itemized customer tax invoices.</p>
+            </div>
+          </div>
+
+          <div class="spec-item">
+            <div class="spec-check">✓</div>
+            <div>
+              <strong>Any Android Tablet or Phone</strong>
+              <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 2px;">Runs buttery smooth on low-cost Android tablets, captain smartphones, or all-in-one POS terminals (Android 7.0 to 15+).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. Comparison & ROI (Cloud vs Parchiwala RM)
+       ======================================================================== -->
+  <section class="comparison-section" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Clear Financial Advantage</span>
+        <h2 class="section-title">Cloud POS vs. Parchiwala RM</h2>
+        <p class="section-subtitle">Stop paying thousands in monthly subscriptions for software that stops working when your internet hiccups.</p>
+      </div>
+
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature Comparison</th>
+              <th class="highlight-col">Parchiwala RM</th>
+              <th>Traditional Cloud POS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Monthly Software Rent</strong></td>
+              <td class="highlight-col"><span class="check-yes">✓ ₹0 / Lifetime Perpetual</span></td>
+              <td><span class="cross-no">✗ ₹1,500 – ₹4,000 / month forever</span></td>
+            </tr>
+            <tr>
+              <td><strong>Peak Dinner Rush Performance</strong></td>
+              <td class="highlight-col"><span class="check-yes">✓ Instant local response (&lt;5ms)</span></td>
+              <td><span class="cross-no">✗ Frequent cloud lag & timeouts</span></td>
+            </tr>
+            <tr>
+              <td><strong>Works During Internet Outages</strong></td>
+              <td class="highlight-col"><span class="check-yes">✓ 100% Operational (LAN sync)</span></td>
+              <td><span class="cross-no">✗ Orders freeze / offline queues break</span></td>
+            </tr>
+            <tr>
+              <td><strong>Hardware Freedom</strong></td>
+              <td class="highlight-col"><span class="check-yes">✓ Any Android tablet + paired printer</span></td>
+              <td><span class="cross-no">✗ Locked into expensive OEM hardware</span></td>
+            </tr>
+            <tr>
+              <td><strong>Data Ownership & Privacy</strong></td>
+              <td class="highlight-col"><span class="check-yes">✓ 100% On-premise SQLite</span></td>
+              <td><span class="cross-no">✗ Stored on third-party cloud servers</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. Frequently Asked Questions
+       ======================================================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know about setting up Parchiwala RM in your restaurant.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item active">
+          <div class="faq-question">
+            <span>Does Parchiwala RM really work without an active internet connection?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Yes, 100%! Parchiwala RM is built with a local embedded SQLite engine. All billing, table management, KOT routing, and reporting run directly on your hardware. If your broadband or mobile network goes down, your restaurant operations continue uninterrupted.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How do the waiter captain tablets communicate with the master billing counter?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Both the cashier terminal and the waiter devices connect to your restaurant's local Wi-Fi router. The devices communicate peer-to-peer over your Local Area Network (LAN). Even if the router has no internet connectivity, the internal Wi-Fi signal syncs orders instantaneously.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can I use my existing Bluetooth or Wi-Fi thermal printer?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Absolutely. Parchiwala RM connects to any standard ESC/POS Bluetooth and Wi-Fi thermal printer (both 58mm and 80mm). Simply connect via Bluetooth or enter your Wi-Fi printer's local IP address in the app, and you are ready to print.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How do I back up my sales records and menu database?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Parchiwala RM includes a built-in Data Backup & Restore module. You can generate encrypted local database backups with a single tap and store them on a USB pendrive, SD card, or share them securely via email.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is there a free trial or demo available?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Yes! We provide an evaluation Demo Mode APK so you can test all features—including table management, KOT generation, and Bluetooth and Wi-Fi thermal printing—on your own Android devices before purchase.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. Call to Action
+       ======================================================================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <h2>Upgrade Your Restaurant to Zero-Lag POS</h2>
+        <p>Experience the freedom of 100% offline multi-device billing, instant KOTs, and zero monthly subscription fees.</p>
+        <button class="btn btn-primary trigger-demo-modal" style="font-size: 1.15rem; padding: 16px 36px;">
+          🚀 Request Free Evaluation APK
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. Footer
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 8px;">
+            <img src="pwrm_logo_emblem.png" alt="Parchiwala RM" class="nav-logo-icon">
+            <span class="nav-logo-text">Parchi<span class="highlight-amber">wala</span><span class="nav-badge-rm">RM</span></span>
+          </div>
+          <p>
+            The offline-first Restaurant POS & Management System engineered for modern dining establishments, cafes, bars, and food courts.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="#multidevice">Multi-Device Sync</a></li>
+            <li><a href="#features">Table Management</a></li>
+            <li><a href="#simulator">Live POS Simulator</a></li>
+            <li><a href="#hardware">Thermal Printers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Architecture</h5>
+          <ul>
+            <li><a href="#comparison">ROI vs Cloud POS</a></li>
+            <li><a href="#multidevice">Local LAN Protocol</a></li>
+            <li><a href="#faq">Offline Reliability</a></li>
+            <li><a href="#hardware">Supported Devices</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="#" class="trigger-demo-modal">Book Live Demo</a></li>
+            <li><a href="mailto:support@parchiwala.com">support@parchiwala.com</a></li>
+            <li><span>Pune, Maharashtra, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Parchiwala Technologies. All rights reserved. Built with pride for Indian Restaurant Owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       11. Demo Request Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="demo-modal">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close dialog">&times;</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 6px;">Request Evaluation APK</h3>
+      <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px;">
+        Get the fully functional trial APK with multi-device Wi-Fi sync and thermal printing support.
+      </p>
+
+      <iframe name="google_form_target" id="google_form_target" style="display:none;"></iframe>
+      <form id="demo-request-form" action="https://docs.google.com/forms/d/e/1FAIpQLSekKUy8w9NVE9aUbDkpTdr_K2WOWaCI1nsblBhWW-TdJfRjdQ/formResponse" method="POST" target="google_form_target">
+        <div class="form-group">
+          <label class="form-label" for="demo-name">Your Name</label>
+          <input type="text" id="demo-name" name="entry.1236535739" class="form-control" placeholder="e.g. Vikram Sharma" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="demo-restaurant">Restaurant / Cafe Name</label>
+          <input type="text" id="demo-restaurant" name="entry.630565583" class="form-control" placeholder="e.g. Spice Route Cafe" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="demo-phone">WhatsApp / Mobile Number</label>
+          <input type="tel" id="demo-phone" name="entry.506790226" class="form-control" placeholder="e.g. +91 98765 43210" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="demo-city">City</label>
+          <input type="text" id="demo-city" name="entry.37982711" class="form-control" placeholder="e.g. Pune, Mumbai, Bengaluru" required>
+        </div>
+
+        <button type="submit" id="demo-submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+          Send Me Trial APK & Guide
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="pwrm_main.js"></script>
+</body>
+</html>

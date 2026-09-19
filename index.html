@@ -12,6 +12,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo_emblem.png">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="logo_emblem.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -25,15 +28,85 @@
         <span class="nav-logo-text">Parchi<span>wala</span></span>
       </a>
       <nav class="nav-menu" id="nav-menu-bar">
-        <a href="#features" class="nav-link" id="link-features">Features</a>
-        <a href="#security" class="nav-link" id="link-security">Ecosystem</a>
-        <a href="#printer" class="nav-link" id="link-printer">Hardware</a>
-        <a href="#screens" class="nav-link" id="link-screens">App Tour</a>
-        <a href="#reports" class="nav-link" id="link-reports">PDF Reports</a>
-        <a href="#comparison" class="nav-link" id="link-comparison">Comparison</a>
-        <a href="#simulator" class="nav-link" id="link-simulator">Live Demo</a>
+        <!-- Dropdown: Our Products -->
+        <div class="nav-dropdown" id="dropdown-products">
+          <button type="button" class="nav-link dropdown-toggle" id="btn-dropdown-products" aria-expanded="false" aria-haspopup="true">
+            Our Products <span class="dropdown-chevron">▾</span>
+          </button>
+          <div class="dropdown-menu dropdown-menu-products" aria-labelledby="btn-dropdown-products">
+            <a href="#hero" class="dropdown-item active-product">
+              <div class="dropdown-item-icon">🏪</div>
+              <div class="dropdown-item-info">
+                <div class="dropdown-item-header">
+                  <span class="dropdown-item-title">Parchiwala POS (Retail)</span>
+                  <span class="dropdown-item-badge badge-active">Current App</span>
+                </div>
+                <p class="dropdown-item-desc">Ultra-fast offline billing, Udhar ledger &amp; instant 3s thermal printing for shops.</p>
+              </div>
+            </a>
+
+            <a href="pwrm_index.html" target="_blank" rel="noopener" class="dropdown-item">
+              <div class="dropdown-item-icon">🍽️</div>
+              <div class="dropdown-item-info">
+                <div class="dropdown-item-header">
+                  <span class="dropdown-item-title">Parchiwala - Cafe/Resto/Hotel</span>
+                  <span class="dropdown-item-badge badge-rm">Parchiwala RM</span>
+                </div>
+                <p class="dropdown-item-desc">Table management, kitchen order tickets (KOT) &amp; offline multi-printer routing.</p>
+              </div>
+            </a>
+
+            <a href="pwwm_index.html" target="_blank" rel="noopener" class="dropdown-item">
+              <div class="dropdown-item-icon">📦</div>
+              <div class="dropdown-item-info">
+                <div class="dropdown-item-header">
+                  <span class="dropdown-item-title">Parchiwala - Warehouse Mgmt</span>
+                  <span class="dropdown-item-badge badge-wm">Parchiwala WM</span>
+                </div>
+                <p class="dropdown-item-desc">Ultra-fast dispatch stations, barcode label printing &amp; offline inventory hub.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dropdown: POS Tour -->
+        <div class="nav-dropdown" id="dropdown-tour">
+          <button type="button" class="nav-link dropdown-toggle" id="btn-dropdown-tour" aria-expanded="false" aria-haspopup="true">
+            POS Tour <span class="dropdown-chevron">▾</span>
+          </button>
+          <div class="dropdown-menu dropdown-menu-compact" aria-labelledby="btn-dropdown-tour">
+            <a href="#features" class="dropdown-item-simple">
+              <span class="item-simple-icon">⚡</span>
+              <span>Core Features</span>
+            </a>
+            <a href="#security" class="dropdown-item-simple">
+              <span class="item-simple-icon">🔒</span>
+              <span>Hardware Security</span>
+            </a>
+            <a href="#printer" class="dropdown-item-simple">
+              <span class="item-simple-icon">🖨️</span>
+              <span>Thermal Hardware</span>
+            </a>
+            <a href="#screens" class="dropdown-item-simple">
+              <span class="item-simple-icon">📱</span>
+              <span>Interactive App Tour</span>
+            </a>
+            <a href="#reports" class="dropdown-item-simple">
+              <span class="item-simple-icon">📊</span>
+              <span>Automated PDF Reports</span>
+            </a>
+            <a href="#comparison" class="dropdown-item-simple">
+              <span class="item-simple-icon">⚖️</span>
+              <span>POS Comparison</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#simulator" class="nav-link nav-link-simulator" id="link-simulator">
+          <span class="sim-pulse-dot"></span> Live Demo
+        </a>
         <a href="#contact" class="nav-link" id="link-contact">Contact Us</a>
-        <a href="#contact" class="nav-link btn-cta" id="link-pricing-cta">Get Notified</a>
+        <a href="#pricing" class="nav-link btn-cta" id="link-pricing-cta">Get Early Access</a>
       </nav>
       <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
         <span></span>
@@ -135,7 +208,8 @@
             🔒
           </div>
           <h3>Brand Hardware Authorization</h3>
-          <p>Authorized Bluetooth hardware validation ensures seamless pairing with genuine Parchiwala printers without driver hassles.</p>
+          <p>Authorized Bluetooth hardware validation ensures seamless pairing with genuine Parchiwala printers without
+            driver hassles.</p>
         </div>
 
         <div class="feature-card">
@@ -143,7 +217,8 @@
             📲
           </div>
           <h3>WhatsApp PDF Receipts</h3>
-          <p>Share professional digital invoices directly with customers over WhatsApp or email alongside thermal paper receipts.</p>
+          <p>Share professional digital invoices directly with customers over WhatsApp or email alongside thermal paper
+            receipts.</p>
         </div>
 
         <div class="feature-card">
@@ -151,7 +226,8 @@
             💾
           </div>
           <h3>Local Data Backup & Restore</h3>
-          <p>Complete data privacy. Export & import full database JSON backups anytime so you never lose your business records.</p>
+          <p>Complete data privacy. Export & import full database JSON backups anytime so you never lose your business
+            records.</p>
         </div>
       </div>
     </div>
@@ -169,19 +245,22 @@
           thermal hardware.
         </p>
 
-        <div class="verification-box" style="justify-content: center; text-align: left; max-width: 650px; margin: 0 auto;">
+        <div class="verification-box"
+          style="justify-content: center; text-align: left; max-width: 650px; margin: 0 auto;">
           <div class="v-step">
             <span class="v-num">01</span>
             <div>
               <strong>Native ESC/POS Binary Streaming</strong>
-              <p>Direct binary command pipeline formats tables, bold titles, lines, and barcodes at high motor speeds.</p>
+              <p>Direct binary command pipeline formats tables, bold titles, lines, and barcodes at high motor speeds.
+              </p>
             </div>
           </div>
           <div class="v-step">
             <span class="v-num">02</span>
             <div>
               <strong>Dual Paper Roll Support (58mm & 80mm)</strong>
-              <p>Easily switch between compact 32-column receipts and wide 48-column detailed invoices in app settings.</p>
+              <p>Easily switch between compact 32-column receipts and wide 48-column detailed invoices in app settings.
+              </p>
             </div>
           </div>
         </div>
@@ -256,20 +335,23 @@
       <div class="section-header">
         <span class="section-tag">Accounting & Tax Ready</span>
         <h2 class="section-title">Automated PDF Sales & Itemized Reports</h2>
-        <p class="section-subtitle">Generate clean, professional PDF reports for daily sales, GST filing, and product breakdowns. Share instantly over WhatsApp or Email.</p>
+        <p class="section-subtitle">Generate clean, professional PDF reports for daily sales, GST filing, and product
+          breakdowns. Share instantly over WhatsApp or Email.</p>
       </div>
 
       <!-- Report Tabs Selector -->
       <div class="report-toggle-bar">
-        <button class="report-toggle-btn active" id="btn-report-summary" onclick="toggleReportView('summary')">📊 Summary Sales Report</button>
-        <button class="report-toggle-btn" id="btn-report-detailed" onclick="toggleReportView('detailed')">📦 Detailed Product Breakdown Report</button>
+        <button class="report-toggle-btn active" id="btn-report-summary" onclick="toggleReportView('summary')">📊
+          Summary Sales Report</button>
+        <button class="report-toggle-btn" id="btn-report-detailed" onclick="toggleReportView('detailed')">📦 Detailed
+          Product Breakdown Report</button>
       </div>
 
       <!-- PDF Document Preview Card -->
       <div class="pdf-document-card">
         <!-- Document Header -->
         <div class="pdf-doc-header">
-          <h2 class="pdf-doc-title">GUPTA STORE</h2>
+          <h2 class="pdf-doc-title">SHARMA STORE</h2>
           <p class="pdf-doc-sub">Main Market, Sector 4 • Ph: 9876543210</p>
           <h3 class="pdf-doc-report-type" id="pdf-report-type-heading">INVOICES SALES REPORT (ALL - ALL)</h3>
           <p class="pdf-doc-timestamp">Generated on 5 Aug 2026, 11:30</p>
@@ -478,33 +560,43 @@
         <span class="pricing-badge">Simple Merchant Bundle</span>
         <h2 class="pricing-card-title">Lifetime Access. One-Time Hardware Purchase.</h2>
         <p class="pricing-card-desc">
-          No monthly software rentals. Purchase the authorized Parchiwala thermal printer once and get the Parchiwala Mobile POS app completely free for life.
+          No monthly software rentals. Purchase the authorized Parchiwala thermal printer once and get the Parchiwala
+          Mobile POS app completely free for life.
         </p>
 
         <div class="pricing-highlights">
           <div class="price-highlight-item">
-      <div class="section-header">
-        <span class="section-tag">Merchant Access</span>
-        <h2 class="pricing-card-title">Get Parchiwala POS for Your Shop</h2>
-        <p class="section-subtitle">Zero monthly subscription fees. Early access merchants get 1-year free software update & hardware warranty.</p>
-      </div>
+            <div class="section-header">
+              <span class="section-tag">Merchant Access</span>
+              <h2 class="pricing-card-title">Get Parchiwala POS for Your Shop</h2>
+              <p class="section-subtitle">Zero monthly subscription fees. Early access merchants get 1-year free
+                software update & hardware warranty.</p>
+            </div>
 
-      <div class="pricing-card-box">
-        <div class="price-callout">
-          <span class="launch-price-tag">Early Access Launching Soon</span>
-          <p>Register below to receive early merchant launch notifications and free shipping on your printer bundle!</p>
-        </div>
+            <div class="pricing-card-box">
+              <div class="price-callout">
+                <span class="launch-price-tag">Early Access Launching Soon</span>
+                <p>Register below to receive early merchant launch notifications and free shipping on your printer
+                  bundle!</p>
+              </div>
 
-        <!-- Waitlist Signup Form -->
-        <form class="waitlist-form" id="waitlist-signup-form">
-          <div class="form-row">
-            <input type="text" id="waitlist-name" placeholder="Enter full name / shop name" required aria-label="Full Name">
-            <input type="email" id="waitlist-email" placeholder="Enter shop email address (optional)" aria-label="Email address">
-            <input type="tel" id="waitlist-phone" placeholder="Enter 10-digit mobile number" required aria-label="Mobile number">
+              <!-- Waitlist Signup Form -->
+              <form class="waitlist-form" id="waitlist-signup-form">
+                <div class="form-row">
+                  <input type="text" id="waitlist-name" placeholder="Enter full name / shop name" required
+                    aria-label="Full Name">
+                  <input type="email" id="waitlist-email" placeholder="Enter shop email address (optional)"
+                    aria-label="Email address">
+                  <input type="tel" id="waitlist-phone" placeholder="Enter 10-digit mobile number" required
+                    aria-label="Mobile number">
+                </div>
+                <button type="submit" class="btn btn-primary" id="btn-submit-waitlist">Register for Early
+                  Access</button>
+              </form>
+              <div class="form-feedback-message" id="waitlist-feedback"></div>
+            </div>
           </div>
-          <button type="submit" class="btn btn-primary" id="btn-submit-waitlist">Register for Early Access</button>
-        </form>
-        <div class="form-feedback-message" id="waitlist-feedback"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -515,7 +607,8 @@
       <div class="section-header">
         <span class="section-tag">Get In Touch</span>
         <h2 class="section-title">Contact Our POS & Printer Support Team</h2>
-        <p class="section-subtitle">Have questions about Parchiwala POS software, printer hardware compatibility, or custom bulk orders? Send us a message or visit our office.</p>
+        <p class="section-subtitle">Have questions about Parchiwala POS software, printer hardware compatibility, or
+          custom bulk orders? Send us a message or visit our office.</p>
       </div>
 
       <div class="contact-grid">
@@ -553,12 +646,17 @@
         <div class="contact-card">
           <form class="contact-form" id="contact-us-form">
             <div class="form-row">
-              <input type="text" id="contact-name" placeholder="Your Full Name / Business Name" required aria-label="Full Name">
-              <input type="email" id="contact-email" placeholder="Your Email Address (optional)" aria-label="Email Address">
-              <input type="tel" id="contact-phone" placeholder="10-digit Mobile Number" required aria-label="Mobile Number">
+              <input type="text" id="contact-name" placeholder="Your Full Name / Business Name" required
+                aria-label="Full Name">
+              <input type="email" id="contact-email" placeholder="Your Email Address (optional)"
+                aria-label="Email Address">
+              <input type="tel" id="contact-phone" placeholder="10-digit Mobile Number" required
+                aria-label="Mobile Number">
             </div>
             <div class="form-row" style="margin-top: 12px;">
-              <textarea id="contact-message" rows="4" placeholder="How can we help you? (e.g. Printer compatibility, hardware order query...)" aria-label="Message"></textarea>
+              <textarea id="contact-message" rows="4"
+                placeholder="How can we help you? (e.g. Printer compatibility, hardware order query...)"
+                aria-label="Message"></textarea>
             </div>
             <button type="submit" class="btn btn-primary" id="btn-submit-contact">Submit Message</button>
           </form>
@@ -580,11 +678,11 @@
           and micro-merchants.</p>
       </div>
       <div class="footer-links">
-        <h4>Ecosystem</h4>
-        <a href="#features">POS Features</a>
-        <a href="#security">Hardware Security</a>
-        <a href="#printer">Thermal Printer</a>
-        <a href="#screens">App Showcase</a>
+        <h4>Our Products</h4>
+        <a href="#hero">Parchiwala POS (Retail)</a>
+        <a href="pwrm_index.html" target="_blank" rel="noopener">Parchiwala RM (Restaurants)</a>
+        <a href="pwwm_index.html" target="_blank" rel="noopener">Parchiwala WM (Warehouses)</a>
+        <a href="#printer">Authorized Thermal Printers</a>
       </div>
       <div class="footer-links">
         <h4>Resources</h4>

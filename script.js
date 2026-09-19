@@ -1068,40 +1068,88 @@ function setupContactForm() {
   form.addEventListener('submit', handleContactSubmit);
 }
 
-// 9. Mobile Navbar Toggle Setup
+// 9. Mobile Navbar Toggle & Dropdown Setup
 function setupNavbarToggle() {
   const toggle = document.getElementById('mobile-menu-toggle');
   const navMenu = document.getElementById('nav-menu-bar');
 
   if (!toggle || !navMenu) return;
 
-  toggle.addEventListener('click', () => {
-    toggle.classList.toggle('active');
+  // Hamburger menu toggle
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = navMenu.classList.toggle('open');
+    toggle.classList.toggle('active', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
 
-    if (navMenu.style.display === 'flex') {
-      navMenu.style.display = 'none';
-    } else {
-      navMenu.style.display = 'flex';
-      navMenu.style.flexDirection = 'column';
-      navMenu.style.position = 'absolute';
-      navMenu.style.top = '80px';
-      navMenu.style.left = '0';
-      navMenu.style.width = '100%';
-      navMenu.style.backgroundColor = 'rgba(249, 252, 252, 0.98)';
-      navMenu.style.padding = '20px';
-      navMenu.style.gap = '16px';
-      navMenu.style.boxShadow = '0 10px 15px rgba(0,0,0,0.05)';
+  // Mobile Dropdown Accordion handling
+  const dropdowns = document.querySelectorAll('.nav-dropdown');
+  dropdowns.forEach(dropdown => {
+    const btn = dropdown.querySelector('.dropdown-toggle');
+    if (!btn) return;
+
+    btn.addEventListener('click', (e) => {
+      // On mobile or touch devices, toggle accordion
+      if (window.innerWidth <= 768) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const isActive = dropdown.classList.toggle('active');
+        btn.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+
+        // Close sibling dropdowns
+        dropdowns.forEach(other => {
+          if (other !== dropdown) {
+            other.classList.remove('active');
+            const otherBtn = other.querySelector('.dropdown-toggle');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    });
+  });
+
+  // Close mobile drawer when clicking nav links or dropdown links
+  const closeLinks = document.querySelectorAll('.nav-link:not(.dropdown-toggle), .dropdown-item, .dropdown-item-simple');
+  closeLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.innerWidth <= 768) {
+        navMenu.classList.remove('open');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+        dropdowns.forEach(d => {
+          d.classList.remove('active');
+          const btn = d.querySelector('.dropdown-toggle');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        });
+      }
+    });
+  });
+
+  // Global click outside to close mobile drawer & dropdowns
+  document.addEventListener('click', (e) => {
+    if (!navMenu.contains(e.target) && !toggle.contains(e.target)) {
+      if (navMenu.classList.contains('open')) {
+        navMenu.classList.remove('open');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
     }
   });
 
-  const navLinks = document.querySelectorAll('.nav-link');
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      if (window.innerWidth <= 768) {
-        navMenu.style.display = 'none';
-        toggle.classList.remove('active');
-      }
-    });
+  // Escape key to dismiss menus
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      navMenu.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded', 'false');
+      dropdowns.forEach(d => {
+        d.classList.remove('active');
+        const btn = d.querySelector('.dropdown-toggle');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+    }
   });
 }
 

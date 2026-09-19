@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parchiwala - WM | Ultra-Fast Offline Warehouse Dispatch & Multi-Protocol Thermal Label Hub</title>
+  <meta name="description" content="Parchiwala - WM (Warehouse & Manufacturing) is a 100% offline-first dispatch management, scan-to-verify picking, and multi-protocol Bluetooth thermal printing system (TSPL, CPCL, ESC/POS) for D2C brands, 3PL logistics, and factories. Zero cloud rent.">
+  <meta name="keywords" content="Warehouse Management System, Offline WMS, Thermal Label Printer, TSPL Printer, 4x6 Shipping Label, Legal Metrology Label, Delhivery Shipping Barcode, Bluetooth Thermal POS, Parchiwala">
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Parchiwala - WM | Offline Warehouse Dispatch & Thermal Label System">
+  <meta property="og:description" content="Multi-printer Bluetooth routing across 4x6 shipping labels, 3x2 Legal Metrology stickers, and 80mm GST bills with zero internet dependency and zero SaaS rent.">
+  <meta property="og:image" content="pwwm_hardware_hub.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="icon" type="image/png" href="pwwm_logo_emblem.png">
+  <link rel="stylesheet" href="pwwm_style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. Navigation Bar
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <img src="pwwm_logo_emblem.png" alt="Parchiwala WM Emblem" class="nav-logo-icon">
+        <span class="nav-logo-text">
+          Parchi<span class="highlight-amber">wala</span>
+          <span class="nav-badge-wm">WM</span>
+        </span>
+      </a>
+
+            <nav class="nav-menu" id="nav-menu">
+        <!-- Category 1: Solutions Dropdown -->
+        <div class="nav-item">
+          <button class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            <span>Solutions</span>
+            <span class="nav-chevron">▼</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="#routing" class="dropdown-item">
+              <div class="di-icon">🖨️</div>
+              <div>
+                <div class="di-title">Triple-Printer Routing</div>
+                <div class="di-desc">Simultaneous 4x6 labels, 3x2 stickers & 80mm bills</div>
+              </div>
+            </a>
+            <a href="#hardware" class="dropdown-item">
+              <div class="di-icon">⚡</div>
+              <div>
+                <div class="di-title">Hardware Print Hub</div>
+                <div class="di-desc">Model PW-SARPW22600 with 2600 mAh battery</div>
+              </div>
+            </a>
+            <a href="#features" class="dropdown-item">
+              <div class="di-icon">🏢</div>
+              <div>
+                <div class="di-title">Enterprise Capabilities</div>
+                <div class="di-desc">100% offline SQLite, Legal Metrology & GST ready</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 2: Interactive Demos Dropdown -->
+        <div class="nav-item">
+          <button class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            <span>Interactive Demos</span>
+            <span class="nav-badge-live">Live</span>
+            <span class="nav-chevron">▼</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="#simulator" class="dropdown-item">
+              <div class="di-icon">📄</div>
+              <div>
+                <div class="di-title">Thermal Slip Simulator</div>
+                <div class="di-desc">Real-time 4x6 shipping, 3x2 box sticker & 80mm bill</div>
+              </div>
+            </a>
+            <a href="#scan-workflow" class="dropdown-item">
+              <div class="di-icon">📷</div>
+              <div>
+                <div class="di-title">Scan-to-Verify Picking</div>
+                <div class="di-desc">Zero-mistake barcode dispatch pipeline</div>
+              </div>
+            </a>
+            <a href="#modals" class="dropdown-item">
+              <div class="di-icon">🪟</div>
+              <div>
+                <div class="di-title">System Popups Suite</div>
+                <div class="di-desc">Print preview, batch queue, order form & mapper</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Direct Nav Links -->
+        <div class="nav-item">
+          <a href="#roi" class="nav-link">ROI Calculator</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="#comparison" class="nav-link">Comparison</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="#faq" class="nav-link">FAQ</a>
+        </div>
+
+        <!-- Primary CTA -->
+        <button class="btn btn-primary btn-sm trigger-demo-modal">Get Demo APK</button>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. Hero Section
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>100% Offline • Multi-Protocol Bluetooth (TSPL / CPCL / ESC-POS) • ₹0 Cloud Rent</span>
+        </div>
+
+        <h1 class="hero-title">
+          The Offline Warehouse Dispatch System That <span class="gradient-text">Never Drops a Box.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Engineered for D2C brands, factory packing lines, and 3PL godowns. <b>Parchiwala-WM</b> eliminates cloud lag, driver crashes, and dispatch mistakes with local SQLite storage, scan-to-verify picking, and autonomous triple-printer Bluetooth routing.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#simulator" class="btn btn-primary">⚡ Try Live Simulator</a>
+          <button class="btn btn-secondary trigger-demo-modal">📦 Request Hardware + APK Demo</button>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-val">&lt; 0.8s</span>
+            <span class="metric-label">Thermal Ejection Speed</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">3 Printers</span>
+            <span class="metric-label">Simultaneous BT Routing</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">100%</span>
+            <span class="metric-label">Local SQLite Engine</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">₹0</span>
+            <span class="metric-label">Lifetime Local License</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Terminal Mockup -->
+      <div class="hero-mockup-wrapper">
+        <div class="terminal-frame">
+          <div class="terminal-header">
+            <div class="terminal-title-row">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span>📦 Parchiwala-WM Station #02</span>
+            </div>
+            <span class="terminal-badge">● SQLite Engine Ready</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="terminal-order-card">
+              <div class="toc-header">
+                <span class="order-code">ORDER #PW-ORD-9021</span>
+                <span class="carrier-tag">Delhivery Express</span>
+              </div>
+              <div class="toc-detail">
+                <b>Customer:</b> Rohit Sharma • Hinjewadi Phase 2, Pune<br>
+                <b>Items:</b> 3 SKUs (Smart Print Hub, 4x6 Roll, Earbuds)
+              </div>
+              <div class="toc-stats">
+                <span>Status: <b style="color: #38bdf8;">Packed (Ready)</b></span>
+                <span style="color: #fbbf24;">COD: ₹1,850.00</span>
+              </div>
+            </div>
+
+            <!-- Printer Routing Telemetry -->
+            <div class="terminal-printer-status">
+              <div class="tps-item">
+                <span>SHIPPING PRINTER</span>
+                <span>TSPL 4x6 (ONLINE)</span>
+              </div>
+              <div class="tps-item">
+                <span>PRODUCT BARCODE</span>
+                <span>TSPL 3x2 (ONLINE)</span>
+              </div>
+              <div class="tps-item">
+                <span>BILL / RECEIPT</span>
+                <span>ESC/POS 80mm (ONLINE)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. Triple-Printer Hardware Routing Architecture
+       ======================================================================== -->
+  <section class="routing-section" id="routing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Intelligent Bluetooth Dispatch</span>
+        <h2 class="section-title">One App. <span class="gradient-text">Three Dedicated Printers Routed Concurrently.</span></h2>
+        <p class="section-desc">
+          Stop manually toggling paper rolls or dealing with messy Windows printer queues. Parchiwala-WM routes jobs by document type directly over Bluetooth serial buffers in less than 800 milliseconds.
+        </p>
+      </div>
+
+      <div class="routing-grid">
+        <!-- 1. Shipping Waybill -->
+        <div class="routing-card card-shipping">
+          <div class="rc-icon-wrap">🚚</div>
+          <span class="rc-protocol">TSPL / CPCL PROTOCOL</span>
+          <h3 class="rc-title">4x6" Shipping Waybills</h3>
+          <p class="rc-desc">
+            Direct thermal carrier waybills for Delhivery, Blue Dart, Xpressbees, Shadowfax, DTDC, and India Post. Scannable Code128 barcodes and routing sorting codes.
+          </p>
+          <ul class="rc-specs">
+            <li>Standard 4x6" (100x150mm) & 4x2" labels</li>
+            <li>Zero rasterization blur; sharp vector barcodes</li>
+            <li>Instant carrier manifest synchronization</li>
+          </ul>
+        </div>
+
+        <!-- 2. Legal Metrology Product Sticker -->
+        <div class="routing-card card-barcode">
+          <div class="rc-icon-wrap">🏷️</div>
+          <span class="rc-protocol">TSPL VECTOR COMMANDS</span>
+          <h3 class="rc-title">3x2" Legal Metrology Stickers</h3>
+          <p class="rc-desc">
+            Statutory commodity labels strictly complying with Indian Legal Metrology Rules. Preloaded with MRP, Net Qty, Month/Year, Country of Origin, and Customer Care.
+          </p>
+          <ul class="rc-specs">
+            <li>3x2", 50x30mm, 2x1" jewelry/box tags</li>
+            <li>Batch serial number sequencing (Code128 / QR)</li>
+            <li>Zero fines from weights & measures inspection</li>
+          </ul>
+        </div>
+
+        <!-- 3. GST Tax Invoice -->
+        <div class="routing-card card-bill">
+          <div class="rc-icon-wrap">🧾</div>
+          <span class="rc-protocol">ESC/POS BINARY DRIVER</span>
+          <h3 class="rc-title">58mm & 80mm GST Bills</h3>
+          <p class="rc-desc">
+            High-speed tax invoices, pick-slips, and packing checklists. Itemized HSN codes, CGST/SGST/IGST calculation, and automatic paper cutting.
+          </p>
+          <ul class="rc-specs">
+            <li>58mm portable & 80mm heavy-duty desktop slips</li>
+            <li>Tax-inclusive and exclusive rate engines</li>
+            <li>Multilingual prints (English, Marathi, Hindi)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. Interactive Live Simulator
+       ======================================================================== -->
+  <section class="simulator-section" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Hardware Simulator</span>
+        <h2 class="section-title">Test Drive the <span class="gradient-text">Thermal Print Engine Live.</span></h2>
+        <p class="section-desc">
+          Edit order values in real time to see how Parchiwala-WM formats and streams vector commands to physical thermal heads.
+        </p>
+      </div>
+
+      <div class="simulator-container">
+        <!-- Navigation Tabs -->
+        <div class="sim-nav">
+          <button class="sim-tab-btn active" data-mode="shipping">📦 4x6" Shipping Waybill</button>
+          <button class="sim-tab-btn" data-mode="legal">🏷️ 3x2" Legal Metrology</button>
+          <button class="sim-tab-btn" data-mode="bill">🧾 80mm GST Invoice</button>
+        </div>
+
+        <div class="sim-body">
+          <!-- Controls Panel -->
+          <div class="sim-control-panel" id="sim-controls">
+            <!-- Dynamically populated by pwwm_main.js -->
+          </div>
+
+          <!-- Thermal Slip Viewport -->
+          <div class="sim-preview-panel">
+            <div class="thermal-slip-viewport">
+              <div class="thermal-slip" id="thermal-paper">
+                <!-- Dynamically populated by pwwm_main.js -->
+              </div>
+            </div>
+
+            <button class="btn btn-amber sim-eject-btn" id="sim-eject-btn">
+              🖨️ Eject Sample Print (Audio Simulation)
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. Interactive Scan-to-Verify Fulfillment Workflow
+       ======================================================================== -->
+  <section class="routing-section" id="scan-workflow">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Zero-Mistake Packing</span>
+        <h2 class="section-title">Scan-to-Verify: <span class="gradient-text">Eliminate Costly Dispatch Errors.</span></h2>
+        <p class="section-desc">
+          Incorrect dispatches cost D2C brands ₹150–₹350 per RTO return. Parchiwala-WM locks shipping label printing until every line item barcode is physically verified.
+        </p>
+      </div>
+
+      <div class="simulator-container" style="padding: 2.5rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <span style="font-family: var(--font-mono); font-size: 1.1rem; color: #93c5fd; font-weight: 700;">ORDER #PW-ORD-9021</span>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Customer: Rohit Sharma • 3 Items Pending Verification</div>
+          </div>
+          <span id="order-status-pill" style="padding: 0.35rem 1rem; border-radius: 999px; background: rgba(245, 158, 11, 0.2); color: #fbbf24; font-weight: 700; font-size: 0.85rem;">
+            Pending Verification
+          </span>
+        </div>
+
+        <!-- Progress Bar -->
+        <div style="background: rgba(255, 255, 255, 0.08); border-radius: 999px; height: 10px; overflow: hidden; margin-bottom: 0.8rem;">
+          <div id="scan-progress-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, #3b82f6, #10b981); transition: width 0.3s ease;"></div>
+        </div>
+        <div id="scan-progress-text" style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.8rem; text-align: right;">
+          0 of 3 SKUs Verified (0%)
+        </div>
+
+        <!-- Item Rows -->
+        <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
+          <div style="background: rgba(30, 41, 59, 0.6); border: 1px solid var(--border-light); border-radius: 12px; padding: 1rem 1.4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <div style="font-weight: 700;">ParchiWala Smart Billing & Print Hub</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">SKU: PW-SARPW22600 • Barcode: S5M26060128</div>
+            </div>
+            <button id="scan-item-1" class="btn btn-secondary btn-sm" style="border-radius: 8px;">📷 Scan Barcode</button>
+          </div>
+
+          <div style="background: rgba(30, 41, 59, 0.6); border: 1px solid var(--border-light); border-radius: 12px; padding: 1rem 1.4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <div style="font-weight: 700;">Thermal Sticker Label Roll (4x6 inch, 500 Sheets)</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">SKU: LBL-THM-4X6 • Barcode: 8901234567894</div>
+            </div>
+            <button id="scan-item-2" class="btn btn-secondary btn-sm" style="border-radius: 8px;">📷 Scan Barcode</button>
+          </div>
+
+          <div style="background: rgba(30, 41, 59, 0.6); border: 1px solid var(--border-light); border-radius: 12px; padding: 1rem 1.4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <div style="font-weight: 700;">Wireless Bluetooth Earbuds TWS-X9</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">SKU: AUDIO-TWS-90 • Barcode: 8901234567890</div>
+            </div>
+            <button id="scan-item-3" class="btn btn-secondary btn-sm" style="border-radius: 8px;">📷 Scan Barcode</button>
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <button id="btn-scan-action" class="btn btn-secondary">⚡ Auto-Scan Next Item</button>
+          <button id="btn-dispatch-order" class="btn btn-secondary" style="opacity: 0.5; cursor: not-allowed;" disabled>
+            🚀 Print 4x6 Waybill & Dispatch Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       5.5 Interactive Popups & System Modals Showcase
+       ======================================================================== -->
+  <section class="modals-showcase-section" id="modals">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Modal Suite</span>
+        <h2 class="section-title">Experience Every <span class="gradient-text">System Popup & Dispatch Dialog.</span></h2>
+        <p class="section-desc">
+          Click any card below to launch the authentic, theme-crafted interactive popups used daily on warehouse packing lines.
+        </p>
+      </div>
+
+      <div class="modals-grid">
+        <!-- 1. Print Preview Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">🖨️</div>
+              <div>
+                <h3 class="mlc-title">Thermal Print Preview</h3>
+                <span class="mlc-badge">TSPL / CPCL / ESC-POS</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Comprehensive preview modal with multi-format paper size toggle (4x6", 3x2", 80mm), print copies counter, contrast density slider, and Bluetooth stream trigger.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-print-preview">
+            ⚡ Open Print Preview Modal
+          </button>
+        </div>
+
+        <!-- 2. Batch Print Queue Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">📦</div>
+              <div>
+                <h3 class="mlc-title">Batch Print Queue</h3>
+                <span class="mlc-badge">High-Speed Execution</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Simulates batch printing 25 warehouse orders simultaneously. Interactive progress tracker, live order telemetry, and pause/resume execution controls.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-batch-print">
+            ⚡ Open Batch Print Modal
+          </button>
+        </div>
+
+        <!-- 3. Order Form Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">📝</div>
+              <div>
+                <h3 class="mlc-title">Create / Edit Order</h3>
+                <span class="mlc-badge">Dispatch Management</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Full order creation dialog with customer details, state picker, carrier assignment (Delhivery, Blue Dart), multi-item SKU table, and COD reconciliation.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-order-form">
+            ⚡ Open Order Form Modal
+          </button>
+        </div>
+
+        <!-- 4. Product Catalog SKU Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">🏷️</div>
+              <div>
+                <h3 class="mlc-title">Product Catalog & SKUs</h3>
+                <span class="mlc-badge">Inventory Management</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Search and manage warehouse SKUs, live stock quantities, low-stock warnings, HSN code classification, and statutory GST taxation rates.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-product-catalog">
+            ⚡ Open Product Catalog Modal
+          </button>
+        </div>
+
+        <!-- 5. Bluetooth Printer Manager Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">📶</div>
+              <div>
+                <h3 class="mlc-title">Bluetooth Printer Manager</h3>
+                <span class="mlc-badge">Hardware Pairing</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Live wireless device scan list, RSSI signal indicators, triple-printer role assignment (Bill, Shipping Label, Barcode), and test print triggers.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-printer-manager">
+            ⚡ Open Printer Manager Modal
+          </button>
+        </div>
+
+        <!-- 6. Excel/CSV Smart Column Mapper Modal -->
+        <div class="modal-launcher-card">
+          <div>
+            <div class="mlc-header">
+              <div class="mlc-icon">📊</div>
+              <div>
+                <h3 class="mlc-title">CSV & Excel Column Mapper</h3>
+                <span class="mlc-badge">ERP Data Integration</span>
+              </div>
+            </div>
+            <p class="mlc-desc">
+              Intelligent spreadsheet importer with confidence-scored column header matching for Shopify, Amazon, Flipkart, and custom ERP batch files.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" data-open-modal="modal-column-mapper">
+            ⚡ Open Column Mapper Modal
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. Core Product Capabilities
+       ======================================================================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Enterprise Capabilities</span>
+        <h2 class="section-title">Engineered for <span class="gradient-text">Industrial Warehouses & Godowns.</span></h2>
+        <p class="section-desc">
+          Built from the ground up to eliminate every technical friction point encountered on real packing tables.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feat 1 -->
+        <div class="feat-card">
+          <div class="feat-icon">⚡</div>
+          <h3 class="feat-title">Direct Byte-Level Vector Streaming</h3>
+          <p class="feat-desc">
+            No Windows spooler, no Android raster PDF lag. Directly transmits pure TSPL, CPCL, and ESC/POS byte buffers to thermal print heads in &lt; 0.8 seconds.
+          </p>
+        </div>
+
+        <!-- Feat 2 -->
+        <div class="feat-card">
+          <div class="feat-icon">📦</div>
+          <h3 class="feat-title">100% Offline SQLite Database</h3>
+          <p class="feat-desc">
+            Stores tens of thousands of orders, products, and serial batches locally. Works seamlessly in basements, remote industrial estates, and tin-roof sheds.
+          </p>
+        </div>
+
+        <!-- Feat 3 -->
+        <div class="feat-card">
+          <div class="feat-icon">⚖️</div>
+          <h3 class="feat-title">Indian Legal Metrology Compliance</h3>
+          <p class="feat-desc">
+            Statutory declaration engine generating MRP, Net Quantity, Month/Year of Packing, Country of Origin, and Customer Care details required by consumer affairs law.
+          </p>
+        </div>
+
+        <!-- Feat 4 -->
+        <div class="feat-card">
+          <div class="feat-icon">📊</div>
+          <h3 class="feat-title">Bulk Excel (.xlsx) & CSV Mapper</h3>
+          <p class="feat-desc">
+            Import order spreadsheets directly from Amazon, Flipkart, Shopify, WooCommerce, or custom ERPs. Intelligent column mapping handles custom file headers automatically.
+          </p>
+        </div>
+
+        <!-- Feat 5 -->
+        <div class="feat-card">
+          <div class="feat-icon">🌐</div>
+          <h3 class="feat-title">Multilingual Ground-Staff UI</h3>
+          <p class="feat-desc">
+            Native interface in Marathi (मराठी), Hindi (हिंदी), and English with automated regional transliteration, making warehouse helpers instantly productive.
+          </p>
+        </div>
+
+        <!-- Feat 6 -->
+        <div class="feat-card">
+          <div class="feat-icon">🧾</div>
+          <h3 class="feat-title">GST & E-Way Bill Readiness</h3>
+          <p class="feat-desc">
+            Automated CGST/SGST/IGST breakdown, HSN code indexing, and tax-inclusive/exclusive pricing calculations suitable for B2B dispatch and B2C retail packing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. Hardware Showcase: ParchiWala Smart Billing & Print Hub
+       ======================================================================== -->
+  <section class="hardware-section" id="hardware">
+    <div class="container">
+      <div class="hardware-card">
+        <div class="hw-visual">
+          <img src="pwwm_hardware_hub.jpg" alt="ParchiWala Smart Billing and Print Hub">
+        </div>
+
+        <div class="hw-content">
+          <span class="hw-tag">Proprietary Hardware Synergy</span>
+          <h2 class="hw-title">ParchiWala Smart Billing & <span class="gradient-amber">Print Hub</span></h2>
+          <p class="hw-desc">
+            Model <b>PW-SARPW22600</b> is purpose-built for high-volume picking and packing. Combined with Parchiwala-WM, it creates an autonomous, untethered mobile dispatch station that runs all day on a single battery charge.
+          </p>
+
+          <div class="hw-specs-grid">
+            <div class="hw-spec-item">
+              <strong>2600 mAh Battery</strong>
+              <span>14+ hours continuous warehouse dispatch</span>
+            </div>
+            <div class="hw-spec-item">
+              <strong>Dual BT 5.0 (SPP + BLE)</strong>
+              <span>Zero-lag pairing with auto-reconnect</span>
+            </div>
+            <div class="hw-spec-item">
+              <strong>Universal Drivers</strong>
+              <span>TSC, Xprinter, Zebra, TVS, Epson compatible</span>
+            </div>
+            <div class="hw-spec-item">
+              <strong>Ruggedized Body</strong>
+              <span>Drop-resistant chassis for dusty shop floors</span>
+            </div>
+          </div>
+
+          <button class="btn btn-amber trigger-demo-modal">Get Hardware Bundle Quote</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. Interactive ROI & Warehouse Savings Calculator
+       ======================================================================== -->
+  <section class="roi-section" id="roi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Financial Impact</span>
+        <h2 class="section-title">Calculate Your <span class="gradient-text">Annual Operational Savings.</span></h2>
+        <p class="section-desc">
+          See how eliminating RTO dispatch errors and recurring cloud subscriptions dramatically improves your warehouse bottom line.
+        </p>
+      </div>
+
+      <div class="roi-card">
+        <div class="roi-inputs">
+          <div class="roi-slider-group">
+            <div class="roi-slider-label">
+              <span>Daily Order Volume</span>
+              <span id="val-volume">250 orders/day</span>
+            </div>
+            <input type="range" min="50" max="2500" step="25" value="250" class="roi-slider" id="slider-volume">
+          </div>
+
+          <div class="roi-slider-group">
+            <div class="roi-slider-label">
+              <span>Current Picking / Dispatch Error Rate</span>
+              <span id="val-error">3.5%</span>
+            </div>
+            <input type="range" min="0.5" max="8.0" step="0.5" value="3.5" class="roi-slider" id="slider-error">
+          </div>
+
+          <div class="roi-slider-group">
+            <div class="roi-slider-label">
+              <span>Current Cloud WMS / SaaS Monthly Cost</span>
+              <span id="val-saas">₹8,000/mo</span>
+            </div>
+            <input type="range" min="0" max="25000" step="1000" value="8000" class="roi-slider" id="slider-saas">
+          </div>
+        </div>
+
+        <div class="roi-result-box">
+          <div class="roi-headline">Estimated Annual Cost Savings</div>
+          <div class="roi-annual-num" id="roi-annual-savings">₹3,48,600</div>
+
+          <div class="roi-breakdown">
+            <div class="roi-row">
+              <span>RTO Mis-Shipment Loss Saved:</span>
+              <span id="roi-rto-savings">₹2,07,900</span>
+            </div>
+            <div class="roi-row">
+              <span>Packer Labor Efficiency Hours:</span>
+              <span id="roi-labor-savings">₹44,700 (298 hrs)</span>
+            </div>
+            <div class="roi-row">
+              <span>Cloud SaaS Rent Eliminated:</span>
+              <span id="roi-saas-savings">₹96,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. Comparison Table
+       ======================================================================== -->
+  <section class="comparison-section" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Direct Comparison</span>
+        <h2 class="section-title">How Parchiwala-WM Outperforms <span class="gradient-text">Legacy Solutions</span></h2>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>Feature / Metric</th>
+              <th class="col-pwwm">Parchiwala-WM</th>
+              <th>Cloud WMS (Unicommerce/Shiprocket)</th>
+              <th>Desktop Windows Thermal App</th>
+              <th>Manual Paper Slips</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Internet Dependency</b></td>
+              <td class="col-pwwm">0% (100% Offline SQLite)</td>
+              <td>100% Online (Stops during outage)</td>
+              <td>Partial / Depends on API</td>
+              <td>0%</td>
+            </tr>
+            <tr>
+              <td><b>Thermal Print Latency</b></td>
+              <td class="col-pwwm">&lt; 0.8s (Direct TSPL/CPCL)</td>
+              <td>4.5s – 8.0s (Cloud render + PDF)</td>
+              <td>3.0s – 5.0s (Windows Spooler)</td>
+              <td>Manual Handwritten (30s)</td>
+            </tr>
+            <tr>
+              <td><b>Simultaneous Multi-Printer</b></td>
+              <td class="col-pwwm">Yes (Auto-routes Bill + 4x6 + 3x2)</td>
+              <td>Complex / Requires manual select</td>
+              <td>Driver conflict prone</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><b>Scan-to-Verify Fulfillment</b></td>
+              <td class="col-pwwm">Built-in (Zero wrong dispatches)</td>
+              <td>Expensive Add-on Module</td>
+              <td>Not integrated</td>
+              <td>None (High error rate)</td>
+            </tr>
+            <tr>
+              <td><b>Legal Metrology Engine</b></td>
+              <td class="col-pwwm">Automated Indian Compliance</td>
+              <td>Manual CSV prep required</td>
+              <td>Manual template design</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td><b>Monthly Subscription Fees</b></td>
+              <td class="col-pwwm">₹0 Forever (Perpetual)</td>
+              <td>₹5,000 – ₹35,000 / month</td>
+              <td>₹1,500 / month / terminal</td>
+              <td>₹0 (High error losses)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. FAQ Accordion
+       ======================================================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Does Parchiwala-WM require an active internet connection to print labels?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              No. Parchiwala-WM is built on a 100% offline SQLite architecture. You can import orders via Excel or CSV, verify barcodes, generate statutory labels, and print to Bluetooth thermal printers even deep inside remote industrial sheds or basement godowns with zero mobile network.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Which thermal label printer models are supported?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Parchiwala-WM communicates natively using TSPL, CPCL, and ESC/POS printer protocols. It is plug-and-play compatible with the official ParchiWala Smart Hub (PW-SARPW22600), as well as TSC, Zebra, Xprinter, Gprinter, TVS, Epson, and all generic Chinese Bluetooth barcode and receipt printers.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the Indian Legal Metrology label generator protect our business?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Under the Legal Metrology (Packaged Commodities) Rules, 2011, pre-packaged goods sold in India must display statutory declarations including MRP, Net Quantity, Month & Year of Packing, Country of Origin, and Consumer Care details. Parchiwala-WM auto-formats these fields into standardized 3x2" and 50x30mm thermal stickers, protecting you from inspection penalties.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I import order spreadsheets directly from Amazon, Flipkart, or Shopify?</span>
+            <span class="faq-toggle-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes. The File Import/Export module includes an intelligent column mapper that reads both Excel (.xlsx) and CSV files. You simply map your spreadsheet headers once (Order ID, Customer, Address, SKU, Price, Carrier), and Parchiwala-WM batch-processes hundreds of orders instantly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       11. CTA Banner
+       ======================================================================== -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Upgrade Your Warehouse to <span class="gradient-text">Zero-Lag Dispatch.</span></h2>
+        <p>
+          Join hundreds of D2C brands, manufacturing units, and logistics stations running fast, error-free fulfillment without cloud subscriptions.
+        </p>
+        <button class="btn btn-amber trigger-demo-modal" style="font-size: 1.1rem; padding: 1.1rem 2.5rem;">
+          📦 Request Free Trial APK & Hardware Demo
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       12. Footer
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <img src="pwwm_logo_emblem.png" alt="Parchiwala WM Emblem" class="nav-logo-icon">
+            <span class="nav-logo-text">
+              Parchi<span class="highlight-amber">wala</span>
+              <span class="nav-badge-wm">WM</span>
+            </span>
+          </div>
+          <p>
+            Ultra-fast, 100% offline warehouse dispatch, scan-to-verify picking, and multi-protocol thermal label printing engineered for Indian commerce.
+          </p>
+          <div style="margin-top: 1.2rem; font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">
+            📍 <b>Office Address:</b> Sane Chowk, Chikhali Akurdi Rd, Chikhali, Pune, Pimpri-Chinchwad, Maharashtra 411019<br>
+            📞 <b>Phone / WhatsApp Support:</b> <a href="https://wa.me/918551010291" target="_blank" style="color: #60a5fa; text-decoration: none; font-weight: 600;">+91 8551010291</a><br>
+            ✉️ <b>Email Support:</b> <a href="mailto:support@parchiwala.com" style="color: #60a5fa; text-decoration: none; font-weight: 600;">support@parchiwala.com</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="#routing">Triple-Printer Routing</a></li>
+            <li><a href="#simulator">Thermal Slip Simulator</a></li>
+            <li><a href="#scan-workflow">Scan-to-Verify Picking</a></li>
+            <li><a href="#features">Legal Metrology Labels</a></li>
+            <li><a href="#features">Bulk Excel Order Import</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hardware</h4>
+          <ul>
+            <li><a href="#hardware">ParchiWala Smart Hub</a></li>
+            <li><a href="#hardware">Model PW-SARPW22600</a></li>
+            <li><a href="#hardware">4x6" Thermal Printers</a></li>
+            <li><a href="#hardware">Thermal Label Rolls</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Enterprise</h4>
+          <ul>
+            <li><a href="#roi">ROI Calculator</a></li>
+            <li><a href="#comparison">Cloud vs Offline WMS</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#" class="trigger-demo-modal">Contact Sales</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Parchiwala. All Rights Reserved. Made in India.</div>
+        <div style="color: #64748b;">Designed for High-Speed Logistics & Manufacturing</div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========================================================================
+       MODAL 1: Print Preview & Thermal Dispatch Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-print-preview">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>🖨️ Thermal Print Preview</span>
+            <span class="modal-header-badge">ORDER #PW-ORD-9021</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            Target Device: ParchiWala Smart Hub (00:11:22:33:44:55) • BT SPP Connected
+          </div>
+        </div>
+      </div>
+
+      <!-- Paper size tab selector -->
+      <div class="modal-tabs">
+        <button class="modal-tab-pill active">📦 4x6" Shipping Waybill (TSPL)</button>
+        <button class="modal-tab-pill">🏷️ 3x2" Legal Metrology (TSPL)</button>
+        <button class="modal-tab-pill">🧾 80mm GST Invoice (ESC/POS)</button>
+        <button class="modal-tab-pill">🧾 58mm Receipt (ESC/POS)</button>
+      </div>
+
+      <div class="modal-scroll-body" style="display: grid; grid-template-columns: 1fr 1.1fr; gap: 1.5rem; align-items: start;">
+        <!-- Left: Configuration Controls -->
+        <div>
+          <div class="sim-form-group">
+            <label>Assigned Hardware Printer</label>
+            <select class="sim-select">
+              <option>ParchiWala Hub (PW-SARPW22600) - Primary</option>
+              <option>TSC TE244 Direct Thermal</option>
+              <option>RP-80 Bluetooth Desktop</option>
+            </select>
+          </div>
+
+          <div class="sim-row">
+            <div class="sim-form-group">
+              <label>Print Copies</label>
+              <input type="number" class="sim-input" value="1" min="1" max="50">
+            </div>
+            <div class="sim-form-group">
+              <label>Darkness / Density</label>
+              <select class="sim-select">
+                <option>Normal (Density 10)</option>
+                <option selected>High Contrast (Density 13)</option>
+                <option>Ultra Dark (Density 15)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sim-row">
+            <div class="sim-form-group">
+              <label>Print Speed</label>
+              <select class="sim-select">
+                <option>2 inch/sec (Crisp)</option>
+                <option selected>4 inch/sec (Fast)</option>
+                <option>6 inch/sec (Turbo)</option>
+              </select>
+            </div>
+            <div class="sim-form-group">
+              <label>Print Direction</label>
+              <select class="sim-select">
+                <option>Normal (0°)</option>
+                <option>Inverted (180°)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="background: rgba(30, 41, 59, 0.5); border: 1px solid var(--border-light); border-radius: 10px; padding: 0.85rem; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted);">
+            <b style="color: #60a5fa;">TSPL Command Stream Ready:</b> 420 bytes formatted. Direct vector transfer to printhead with zero rasterization delay.
+          </div>
+        </div>
+
+        <!-- Right: Realistic Thermal Paper Preview -->
+        <div style="background: rgba(7, 11, 20, 0.8); border: 1px solid var(--border-light); border-radius: 12px; padding: 1.2rem; display: flex; justify-content: center;">
+          <div class="thermal-slip" style="max-width: 290px; padding: 1.2rem; font-size: 0.78rem;">
+            <div class="tl-header" style="padding-bottom: 0.4rem; margin-bottom: 0.5rem;">
+              <div style="display: flex; justify-content: space-between;">
+                <span class="tl-brand-name" style="font-size: 0.95rem;">DELHIVERY</span>
+                <span style="background: #000; color: #fff; font-weight: 800; padding: 1px 5px; border-radius: 3px; font-size: 0.75rem;">COD</span>
+              </div>
+              <div class="tl-sub">AWB: DEL-8892019482</div>
+            </div>
+
+            <div class="tl-barcode-wrap" style="margin: 0.5rem 0;">
+              <svg viewBox="0 0 240 40" style="width: 95%; height: 35px;">
+                <rect x="0" y="0" width="3" height="35" fill="#000"/>
+                <rect x="6" y="0" width="2" height="35" fill="#000"/>
+                <rect x="12" y="0" width="5" height="35" fill="#000"/>
+                <rect x="22" y="0" width="2" height="35" fill="#000"/>
+                <rect x="30" y="0" width="4" height="35" fill="#000"/>
+                <rect x="40" y="0" width="6" height="35" fill="#000"/>
+                <rect x="52" y="0" width="2" height="35" fill="#000"/>
+                <rect x="60" y="0" width="5" height="35" fill="#000"/>
+                <rect x="72" y="0" width="4" height="35" fill="#000"/>
+                <rect x="82" y="0" width="3" height="35" fill="#000"/>
+                <rect x="92" y="0" width="6" height="35" fill="#000"/>
+                <rect x="104" y="0" width="2" height="35" fill="#000"/>
+                <rect x="112" y="0" width="5" height="35" fill="#000"/>
+                <rect x="124" y="0" width="3" height="35" fill="#000"/>
+                <rect x="132" y="0" width="6" height="35" fill="#000"/>
+                <rect x="144" y="0" width="3" height="35" fill="#000"/>
+                <rect x="152" y="0" width="5" height="35" fill="#000"/>
+                <rect x="164" y="0" width="4" height="35" fill="#000"/>
+                <rect x="174" y="0" width="5" height="35" fill="#000"/>
+                <rect x="184" y="0" width="2" height="35" fill="#000"/>
+                <rect x="192" y="0" width="6" height="35" fill="#000"/>
+                <rect x="204" y="0" width="4" height="35" fill="#000"/>
+                <rect x="214" y="0" width="3" height="35" fill="#000"/>
+                <rect x="222" y="0" width="5" height="35" fill="#000"/>
+              </svg>
+              <div class="sim-barcode-text" style="font-size: 0.7rem;">DEL-8892019482</div>
+            </div>
+
+            <div style="font-size: 0.72rem; border-bottom: 1px dashed #000; padding-bottom: 0.4rem; margin-bottom: 0.4rem;">
+              <b>SHIP TO:</b> Rohit Sharma<br>
+              Sane Chowk, Chikhali Akurdi Rd, Chikhali, Pune, Pimpri-Chinchwad, Maharashtra 411019
+            </div>
+
+            <div style="display: flex; justify-content: space-between; font-size: 0.72rem; font-weight: 700;">
+              <span>Collect COD:</span>
+              <span>₹1,850.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end; gap: 1rem;">
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('modal-print-preview').classList.remove('active')">Cancel</button>
+        <button class="btn btn-primary btn-sm" onclick="alert('Printing 4x6 Waybill for Order #PW-ORD-9021 via Bluetooth!'); document.getElementById('modal-print-preview').classList.remove('active');">
+          ⚡ Send to Bluetooth Printer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: Batch Print Queue Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-batch-print">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>📦 Batch Print Dispatch Queue</span>
+            <span class="modal-header-badge">25 ORDERS SELECTED</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            Active Job: 4x6" Courier Shipping Waybills via TSPL Streamer
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-body">
+        <!-- Progress Counter Box -->
+        <div class="modal-batch-box">
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.3rem;">Current Dispatch Progress</div>
+          <div class="mbb-count" id="batch-count-text">18 / 25</div>
+          <div class="mbb-bar-bg">
+            <div class="mbb-bar-fill" id="batch-progress-fill" style="width: 72%;"></div>
+          </div>
+          <div style="font-size: 0.8rem; color: #34d399; font-weight: 600;" id="batch-status-sub">
+            Streaming Order #PW-ORD-9024 (Delhivery Express)...
+          </div>
+        </div>
+
+        <!-- Recent Queue Items -->
+        <div style="font-size: 0.85rem; font-weight: 700; margin-bottom: 0.8rem; color: #ffffff;">Batch Stream Log</div>
+        <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span style="color: #34d399;">✓</span>
+              <div>
+                <div class="mdi-name">#PW-ORD-9021 • Rohit Sharma</div>
+                <div class="mdi-sub">Delhivery Surface • 0.85 kg • AWB: DEL-8892019482</div>
+              </div>
+            </div>
+            <span class="mdi-role-tag">Ejected (0.78s)</span>
+          </div>
+
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span style="color: #34d399;">✓</span>
+              <div>
+                <div class="mdi-name">#PW-ORD-9022 • Priyanka Shinde</div>
+                <div class="mdi-sub">Blue Dart Air • 0.40 kg • AWB: BLU-9901847192</div>
+              </div>
+            </div>
+            <span class="mdi-role-tag">Ejected (0.81s)</span>
+          </div>
+
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span style="color: #34d399;">✓</span>
+              <div>
+                <div class="mdi-name">#PW-ORD-9023 • Amit Deshmukh</div>
+                <div class="mdi-sub">Xpressbees B2C • 1.20 kg • AWB: XPR-5541098234</div>
+              </div>
+            </div>
+            <span class="mdi-role-tag">Ejected (0.75s)</span>
+          </div>
+
+          <div class="modal-device-item" style="border-color: rgba(59, 130, 246, 0.4); background: rgba(37, 99, 235, 0.1);">
+            <div class="mdi-left">
+              <span style="color: #60a5fa;">⏳</span>
+              <div>
+                <div class="mdi-name" style="color: #93c5fd;">#PW-ORD-9024 • Mahesh Kulkarni</div>
+                <div class="mdi-sub">Shadowfax Surface • 0.65 kg • AWB: SHD-1192837465</div>
+              </div>
+            </div>
+            <span style="font-size: 0.72rem; color: #60a5fa; font-weight: 700;">Printing Now</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+        <span style="font-size: 0.8rem; color: var(--text-muted);">Estimated Completion: 5.4 seconds remaining</span>
+        <div style="display: flex; gap: 0.8rem;">
+          <button class="btn btn-secondary btn-sm" id="btn-batch-pause">⏸ Pause</button>
+          <button class="btn btn-primary btn-sm" onclick="document.getElementById('modal-batch-print').classList.remove('active')">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: Order Form Modal (Create / Edit Order)
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-order-form">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>📝 Create / Edit Warehouse Order</span>
+            <span class="modal-header-badge">NEW ORDER #PW-ORD-9025</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            Direct entry into local SQLite storage with auto-generated barcode
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-body">
+        <h4 style="font-size: 0.95rem; margin-bottom: 0.8rem; color: #60a5fa;">1. Customer & Shipping Details</h4>
+        <div class="sim-row">
+          <div class="sim-form-group">
+            <label>Customer Full Name</label>
+            <input type="text" class="sim-input" value="Siddharth Malhotra">
+          </div>
+          <div class="sim-form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="sim-input" value="+91 98220 12345">
+          </div>
+        </div>
+
+        <div class="sim-form-group">
+          <label>Delivery Address</label>
+          <input type="text" class="sim-input" value="Flat 402, Green Acre Tower, Baner Pashan Link Road">
+        </div>
+
+        <div class="sim-row">
+          <div class="sim-form-group">
+            <label>City & State</label>
+            <input type="text" class="sim-input" value="Pune, Maharashtra">
+          </div>
+          <div class="sim-form-group">
+            <label>Pincode</label>
+            <input type="text" class="sim-input" value="411045">
+          </div>
+        </div>
+
+        <h4 style="font-size: 0.95rem; margin: 1.2rem 0 0.8rem; color: #60a5fa;">2. Dispatch Carrier & Payment</h4>
+        <div class="sim-row">
+          <div class="sim-form-group">
+            <label>Shipping Carrier</label>
+            <select class="sim-select">
+              <option>Delhivery Surface (Air/Surface)</option>
+              <option>Blue Dart Express</option>
+              <option>Xpressbees B2C</option>
+              <option>DTDC Plus</option>
+            </select>
+          </div>
+          <div class="sim-form-group">
+            <label>Payment Method</label>
+            <select class="sim-select">
+              <option>COD (Cash on Delivery)</option>
+              <option>PREPAID (Razorpay / UPI)</option>
+            </select>
+          </div>
+        </div>
+
+        <h4 style="font-size: 0.95rem; margin: 1.2rem 0 0.8rem; color: #60a5fa;">3. Order Line Items</h4>
+        <table class="modal-table">
+          <thead>
+            <tr>
+              <th>SKU / Item Name</th>
+              <th>Qty</th>
+              <th>Rate (₹)</th>
+              <th>GST</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <b>PW-SARPW22600</b><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">ParchiWala Smart Billing & Print Hub</span>
+              </td>
+              <td>1</td>
+              <td>₹6,500.00</td>
+              <td>18%</td>
+              <td><b>₹6,500.00</b></td>
+            </tr>
+            <tr>
+              <td>
+                <b>LBL-THM-4X6</b><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">Thermal Sticker Label Roll (500 sheets)</span>
+              </td>
+              <td>2</td>
+              <td>₹499.00</td>
+              <td>18%</td>
+              <td><b>₹998.00</b></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border-light); border-radius: 10px; padding: 1rem; display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Total 2 Line Items (3 Units)</span>
+          </div>
+          <div style="text-align: right;">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Grand Total Amount:</span>
+            <div style="font-size: 1.4rem; font-weight: 800; color: #34d399;">₹7,498.00</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end; gap: 1rem;">
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('modal-order-form').classList.remove('active')">Cancel</button>
+        <button class="btn btn-amber btn-sm" onclick="alert('Order #PW-ORD-9025 saved into local SQLite! Waybill generated.'); document.getElementById('modal-order-form').classList.remove('active');">
+          💾 Save Order & Generate Waybill
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 4: Product Catalog & SKU Inventory Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-product-catalog">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>🏷️ Product Catalog & Inventory SKUs</span>
+            <span class="modal-header-badge">8 ACTIVE SKUs</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            Warehouse Inventory master database with HSN and GST rate mapping
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-body">
+        <div style="display: flex; gap: 1rem; margin-bottom: 1.2rem;">
+          <input type="text" class="sim-input" placeholder="🔍 Search by SKU, Barcode, or Title..." style="flex: 1;">
+          <button class="btn btn-secondary btn-sm">+ Add SKU</button>
+        </div>
+
+        <table class="modal-table">
+          <thead>
+            <tr>
+              <th>SKU / Barcode</th>
+              <th>Product Title</th>
+              <th>Category</th>
+              <th>Stock</th>
+              <th>Price</th>
+              <th>GST</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span style="font-family: var(--font-mono); font-weight: 700; color: #93c5fd;">PW-SARPW22600</span><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">S5M26060128</span>
+              </td>
+              <td><b>ParchiWala Smart Billing & Print Hub</b></td>
+              <td><span class="carrier-tag" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa;">Electronics</span></td>
+              <td><span style="color: #f59e0b; font-weight: 700;">10 Pcs</span></td>
+              <td>₹7,500.00</td>
+              <td>18%</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span style="font-family: var(--font-mono); font-weight: 700; color: #93c5fd;">LBL-THM-4X6</span><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">8901234567894</span>
+              </td>
+              <td><b>Thermal Sticker Label Roll (4x6", 500s)</b></td>
+              <td><span class="carrier-tag" style="background: rgba(16, 185, 129, 0.15); color: #34d399;">Supplies</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">200 Rolls</span></td>
+              <td>₹499.00</td>
+              <td>18%</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span style="font-family: var(--font-mono); font-weight: 700; color: #93c5fd;">AUDIO-TWS-90</span><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">8901234567890</span>
+              </td>
+              <td><b>Wireless Bluetooth Earbuds TWS-X9</b></td>
+              <td><span class="carrier-tag" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa;">Electronics</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">45 Pcs</span></td>
+              <td>₹1,499.00</td>
+              <td>18%</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span style="font-family: var(--font-mono); font-weight: 700; color: #93c5fd;">WAT-SMART-V2</span><br>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">8901234567891</span>
+              </td>
+              <td><b>Smart Fitness Watch Series 5</b></td>
+              <td><span class="carrier-tag" style="background: rgba(168, 85, 247, 0.15); color: #c084fc;">Wearables</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">20 Pcs</span></td>
+              <td>₹2,999.00</td>
+              <td>18%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end;">
+        <button class="btn btn-primary btn-sm" onclick="document.getElementById('modal-product-catalog').classList.remove('active')">Close Catalog</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 5: Bluetooth Printer Manager Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-printer-manager">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>📶 Bluetooth Printer Manager</span>
+            <span class="modal-header-badge">3 ROUTED PRINTERS</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            Dual Mode SPP & BLE printer discovery and role allocation
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-body">
+        <h4 style="font-size: 0.95rem; margin-bottom: 0.8rem; color: #60a5fa;">Active Role Assignments</h4>
+        <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.8rem;">
+          <!-- Role 1 -->
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span class="mdi-icon">🚚</span>
+              <div>
+                <div class="mdi-name">TSC TE244 Direct Thermal (AA:BB:CC:DD:EE:FF)</div>
+                <div class="mdi-sub">Protocol: TSPL • Resolution: 203 DPI • Paper: 4x6" Waybill</div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.6rem;">
+              <span class="mdi-role-tag" style="background: rgba(59, 130, 246, 0.2); color: #60a5fa;">SHIPPING PRINTER</span>
+              <button class="btn btn-secondary btn-sm btn-assign-role">Change</button>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span class="mdi-icon">🏷️</span>
+              <div>
+                <div class="mdi-name">RP-80 Mobile Bluetooth (11:22:33:44:55:66)</div>
+                <div class="mdi-sub">Protocol: TSPL • Resolution: 203 DPI • Paper: 3x2" Statutory</div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.6rem;">
+              <span class="mdi-role-tag" style="background: rgba(245, 158, 11, 0.2); color: #fbbf24;">BARCODE PRINTER</span>
+              <button class="btn btn-secondary btn-sm btn-assign-role">Change</button>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="modal-device-item">
+            <div class="mdi-left">
+              <span class="mdi-icon">🧾</span>
+              <div>
+                <div class="mdi-name">ParchiWala Smart Hub (00:11:22:33:44:55)</div>
+                <div class="mdi-sub">Protocol: ESC/POS • 2600 mAh Battery • Paper: 80mm GST Bill</div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.6rem;">
+              <span class="mdi-role-tag" style="background: rgba(16, 185, 129, 0.2); color: #34d399;">BILL PRINTER</span>
+              <button class="btn btn-secondary btn-sm btn-assign-role">Change</button>
+            </div>
+          </div>
+        </div>
+
+        <h4 style="font-size: 0.95rem; margin-bottom: 0.8rem; color: #60a5fa;">Discovered Nearby Devices</h4>
+        <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border-light); border-radius: 12px; padding: 1rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem;">
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Scanning range (10 meters)...</span>
+            <button class="btn btn-secondary btn-sm" onclick="alert('Scanning for Bluetooth devices... Found 4 printers.')">🔄 Refresh Scan</button>
+          </div>
+          <div class="modal-device-item" style="margin-bottom: 0;">
+            <div class="mdi-left">
+              <span style="color: #94a3b8;">📶</span>
+              <div>
+                <div class="mdi-name">Zebra QLn420 Mobile (CPCL)</div>
+                <div class="mdi-sub">MAC: 98:D3:31:80:55:12 • RSSI: -48 dBm (Strong)</div>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-sm btn-assign-role">Pair & Assign</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end;">
+        <button class="btn btn-primary btn-sm" onclick="document.getElementById('modal-printer-manager').classList.remove('active')">Save & Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 6: CSV / Excel Bulk Order Import & Column Mapper Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="modal-column-mapper">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header-bar">
+        <div>
+          <div class="modal-header-title">
+            <span>📊 Bulk CSV/Excel Column Mapper</span>
+            <span class="modal-header-badge">350 ORDERS DETECTED</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">
+            File: Shopify_Orders_Batch_2026-09-19.xlsx • Auto-Mapping 100% Validated
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-body">
+        <div style="background: rgba(30, 41, 59, 0.5); border: 1px solid var(--border-light); border-radius: 10px; padding: 0.9rem 1.1rem; margin-bottom: 1.2rem; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 0.85rem; color: var(--text-muted);">
+            Detected platform: <b style="color: #60a5fa;">Shopify E-Commerce Export</b>
+          </span>
+          <span style="font-size: 0.78rem; background: rgba(16, 185, 129, 0.15); color: #34d399; padding: 2px 8px; border-radius: 999px; font-weight: 700;">
+            8 of 8 Headers Matched
+          </span>
+        </div>
+
+        <table class="modal-table">
+          <thead>
+            <tr>
+              <th>Parchiwala Field</th>
+              <th>Spreadsheet Header</th>
+              <th>Match Confidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Order ID</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Name (#1092)</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Customer Name</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Shipping Name</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Phone Number</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Shipping Phone</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Shipping Address</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Shipping Street</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Line Item SKU</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Lineitem sku</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Item Quantity</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Lineitem quantity</span></td>
+              <td><span style="color: #34d399; font-weight: 700;">100% Exact</span></td>
+            </tr>
+            <tr>
+              <td><b>Payment Method</b></td>
+              <td><span style="font-family: var(--font-mono); color: #93c5fd;">Financial Status</span></td>
+              <td><span style="color: #fbbf24; font-weight: 700;">95% Inferred (COD/Paid)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end; gap: 1rem;">
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('modal-column-mapper').classList.remove('active')">Cancel</button>
+        <button class="btn btn-primary btn-sm" id="btn-import-confirm">
+          ⚡ Import 350 Orders to Dispatch Queue
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       13. Demo Booking Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="demo-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #ffffff;">Request Trial APK & Hardware Demo</h3>
+      <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+        Get an APK install file and schedule a 15-minute live Bluetooth printer pairing demonstration.
+      </p>
+
+      <form id="demo-form">
+        <div class="sim-form-group">
+          <label>Full Name</label>
+          <input type="text" id="demo-name" name="entry.492128477" class="sim-input" placeholder="e.g. Vikram Joshi" required>
+        </div>
+        <div class="sim-form-group">
+          <label>Company / Warehouse Name</label>
+          <input type="text" id="demo-company" name="entry.2045463229" class="sim-input" placeholder="e.g. Apex Logistics Chikhali" required>
+        </div>
+        <div class="sim-row">
+          <div class="sim-form-group">
+            <label>WhatsApp / Mobile Number</label>
+            <input type="tel" id="demo-phone" name="entry.609153041" class="sim-input" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="sim-form-group">
+            <label>Daily Orders</label>
+            <select id="demo-orders" name="entry.656521268" class="sim-select">
+              <option value="50 - 200 orders/day">50 - 200 orders/day</option>
+              <option value="200 - 1,000 orders/day">200 - 1,000 orders/day</option>
+              <option value="1,000+ orders/day">1,000+ orders/day</option>
+            </select>
+          </div>
+        </div>
+        <div class="sim-form-group">
+          <label>Current Printer Setup</label>
+          <select id="demo-printer" name="entry.1146199808" class="sim-select">
+            <option value="TSC / Zebra / 4x6 Thermal">TSC / Zebra / 4x6 Thermal</option>
+            <option value="Standard 58mm / 80mm POS">Standard 58mm / 80mm POS</option>
+            <option value="Looking for ParchiWala Smart Hub">Looking for ParchiWala Smart Hub</option>
+            <option value="Regular A4 Laser Printer">Regular A4 Laser Printer</option>
+          </select>
+        </div>
+        <button type="submit" id="demo-submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+          🚀 Send Me Trial APK & Quote
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="pwwm_main.js"></script>
+
+  <!-- ========================================================================
+       MODAL: Custom Themed Alert Dialog (Replaces native browser alert)
+       ======================================================================== -->
+  <div class="modal-overlay" id="custom-alert-modal" style="z-index: 3000;">
+    <div class="modal-card custom-alert-card">
+      <div class="ca-icon-wrap" id="ca-icon">⚡</div>
+      <h3 class="ca-title" id="ca-title">System Notification</h3>
+      <p class="ca-message" id="ca-message">Notification details</p>
+      <div class="ca-actions">
+        <button class="btn btn-primary" id="ca-ok-btn">Acknowledge</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
