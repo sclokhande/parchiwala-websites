@@ -1,4 +1,4 @@
-# Parchiwala Web Platform & Product Suite
+# Parchiwala Web Platform & Product Suite all
 
 Welcome to the official web portal repository for **Parchiwala** — an ultra-fast, offline-first billing, Point-of-Sale (POS), and multi-protocol thermal hardware ecosystem.
 
