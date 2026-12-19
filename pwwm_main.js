@@ -68,15 +68,39 @@ function initNavigation() {
   });
 
   if (toggle && menu) {
-    toggle.addEventListener('click', () => {
-      menu.classList.toggle('open');
+    const closeMenu = () => {
+      menu.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.querySelectorAll('.nav-item.dropdown-open').forEach(item => {
+        item.classList.remove('dropdown-open');
+        item.querySelector('.nav-dropdown-trigger')?.setAttribute('aria-expanded', 'false');
+      });
+    };
+
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = menu.classList.toggle('open');
+      toggle.classList.toggle('active', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
 
     // Close menu when clicking any nav link or dropdown item
     document.querySelectorAll('.nav-link, .dropdown-item, .trigger-demo-modal').forEach(link => {
-      link.addEventListener('click', () => {
-        menu.classList.remove('open');
-      });
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+        closeMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeMenu();
+      }
     });
   }
 
@@ -87,7 +111,8 @@ function initNavigation() {
         e.preventDefault();
         const parentItem = trigger.closest('.nav-item');
         if (parentItem) {
-          parentItem.classList.toggle('dropdown-open');
+          const isOpen = parentItem.classList.toggle('dropdown-open');
+          trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         }
       }
     });

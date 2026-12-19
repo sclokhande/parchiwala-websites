@@ -1156,6 +1156,7 @@ function setupNavbarToggle() {
 // 10. PDF Sample Reports Dynamic Handler
 const pdfReportTemplates = {
   summary: `
+    <div class="pdf-table-wrapper" tabindex="0" role="region" aria-label="Summary sales report table">
     <table class="pdf-table">
       <thead>
         <tr>
@@ -1177,6 +1178,7 @@ const pdfReportTemplates = {
         <tr><td>INV-2026-0009</td><td>01/08/2026</td><td>Rajesh Gupta</td><td><span class="pdf-badge-paid">PAID</span></td><td style="text-align:right; font-weight:bold;">Rs. 1350.00</td></tr>
       </tbody>
     </table>
+    </div>
   `,
   detailed: `
     <div class="pdf-detailed-list">
@@ -1185,6 +1187,7 @@ const pdfReportTemplates = {
           <div><strong class="pdf-inv-id">INV-2026-0016</strong> <span class="pdf-inv-date">05/08/2026</span> <span class="pdf-inv-cust">Cust: Ramesh Kumar</span></div>
           <div><span class="pdf-badge-paid">PAID</span> <strong class="pdf-inv-total">Rs. 1150.00</strong></div>
         </div>
+        <div class="pdf-table-wrapper" tabindex="0" role="region" aria-label="Invoice INV-2026-0016 items">
         <table class="pdf-inner-table">
           <thead>
             <tr><th>Product Item</th><th>Qty / Unit</th><th>Unit Rate</th><th>GST %</th><th style="text-align:right;">Total</th></tr>
@@ -1195,6 +1198,7 @@ const pdfReportTemplates = {
             <tr><td>Whole Wheat Atta 10kg</td><td>1 Pcs</td><td>Rs. 380.00</td><td>0%</td><td style="text-align:right; font-weight:bold;">Rs. 380.00</td></tr>
           </tbody>
         </table>
+        </div>
       </div>
 
       <div class="pdf-inv-card">
@@ -1202,6 +1206,7 @@ const pdfReportTemplates = {
           <div><strong class="pdf-inv-id">INV-2026-0015</strong> <span class="pdf-inv-date">05/08/2026</span> <span class="pdf-inv-cust">Cust: Walkin-customer</span></div>
           <div><span class="pdf-badge-paid">PAID</span> <strong class="pdf-inv-total">Rs. 830.00</strong></div>
         </div>
+        <div class="pdf-table-wrapper" tabindex="0" role="region" aria-label="Invoice INV-2026-0015 items">
         <table class="pdf-inner-table">
           <thead>
             <tr><th>Product Item</th><th>Qty / Unit</th><th>Unit Rate</th><th>GST %</th><th style="text-align:right;">Total</th></tr>
@@ -1213,6 +1218,7 @@ const pdfReportTemplates = {
             <tr><td>Tata Salt 1kg</td><td>2 Pcs</td><td>Rs. 28.00</td><td>0%</td><td style="text-align:right; font-weight:bold;">Rs. 75.00</td></tr>
           </tbody>
         </table>
+        </div>
       </div>
 
       <div class="pdf-inv-card">
@@ -1220,6 +1226,7 @@ const pdfReportTemplates = {
           <div><strong class="pdf-inv-id">INV-2026-0014</strong> <span class="pdf-inv-date">04/08/2026</span> <span class="pdf-inv-cust">Cust: Suresh Sharma</span></div>
           <div><span class="pdf-badge-unpaid">UNPAID</span> <strong class="pdf-inv-total">Rs. 900.00</strong></div>
         </div>
+        <div class="pdf-table-wrapper" tabindex="0" role="region" aria-label="Invoice INV-2026-0014 items">
         <table class="pdf-inner-table">
           <thead>
             <tr><th>Product Item</th><th>Qty / Unit</th><th>Unit Rate</th><th>GST %</th><th style="text-align:right;">Total</th></tr>
@@ -1230,6 +1237,7 @@ const pdfReportTemplates = {
             <tr><td>Tata Salt 1kg</td><td>2 Pcs</td><td>Rs. 35.00</td><td>0%</td><td style="text-align:right; font-weight:bold;">Rs. 70.00</td></tr>
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   `
