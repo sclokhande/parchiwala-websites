@@ -1,0 +1,452 @@
+/* Standalone styles for Parchiwala New Customer Registration route */
+
+.reg-body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 85% 12%, rgba(27, 192, 158, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(21, 127, 146, 0.10) 0%, transparent 45%),
+    var(--color-background);
+}
+
+/* Header */
+.reg-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(249, 252, 252, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(21, 127, 146, 0.12);
+}
+
+.reg-header-inner {
+  width: 92%;
+  max-width: 1120px;
+  min-height: 72px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.reg-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reg-logo-icon {
+  height: 36px;
+  width: 36px;
+  object-fit: contain;
+}
+
+.reg-logo-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.45rem;
+  color: var(--color-primary);
+}
+
+.reg-logo-text span {
+  color: var(--color-secondary);
+}
+
+.reg-header-pill {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background-color: rgba(21, 127, 146, 0.1);
+  border: 1px solid rgba(21, 127, 146, 0.22);
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Main Shell */
+.reg-main {
+  flex: 1;
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+.reg-shell {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Left Intro Panel */
+.reg-intro {
+  padding-top: 12px;
+}
+
+.reg-badge {
+  margin-bottom: 1rem;
+}
+
+.reg-title {
+  font-size: clamp(2rem, 1.35rem + 2.4vw, 3rem);
+  line-height: 1.14;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.reg-highlight {
+  color: var(--color-primary);
+}
+
+.reg-subtitle {
+  font-size: 1.05rem;
+  color: var(--color-on-surface-variant);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 46ch;
+}
+
+.reg-perks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.reg-perks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--color-on-surface);
+  line-height: 1.5;
+}
+
+.reg-perks a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.reg-perk-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(16, 157, 131, 0.14);
+  color: var(--color-success);
+  font-weight: 800;
+  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+/* Right Form Card */
+.reg-card {
+  background-color: var(--color-surface);
+  border: 1px solid rgba(21, 127, 146, 0.15);
+  border-radius: var(--border-radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-lg);
+}
+
+.reg-card-head {
+  border-bottom: 1px solid var(--color-surface-variant);
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+
+.reg-card-head h2 {
+  font-size: 1.45rem;
+  margin-bottom: 4px;
+}
+
+.reg-card-head p {
+  font-size: 0.88rem;
+  color: var(--color-on-surface-variant);
+}
+
+.reg-req-mark {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+/* Form Controls */
+.reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reg-label {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.reg-control {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.4;
+  color: var(--color-on-surface);
+  background-color: var(--color-background);
+  border: 1.5px solid #93adb0;
+  border-radius: var(--border-radius-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.reg-control::placeholder {
+  color: #6b7d80;
+}
+
+.reg-control:hover {
+  border-color: var(--color-primary);
+}
+
+.reg-control:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-color: var(--color-primary);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px var(--color-primary-glow);
+}
+
+.reg-control:user-invalid,
+.reg-control[aria-invalid="true"] {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.reg-textarea {
+  resize: vertical;
+  min-height: 104px;
+}
+
+.reg-select-wrap {
+  position: relative;
+}
+
+.reg-select-wrap::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: 16px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  transform: translateY(-65%) rotate(45deg);
+  pointer-events: none;
+}
+
+.reg-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: 40px;
+  cursor: pointer;
+}
+
+.reg-hint {
+  font-size: 0.82rem;
+  color: var(--color-on-surface-variant);
+}
+
+.reg-error {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+.reg-status {
+  padding: 12px 14px;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.reg-status.is-info {
+  background-color: rgba(21, 127, 146, 0.08);
+  border-color: rgba(21, 127, 146, 0.25);
+  color: var(--color-primary);
+}
+
+.reg-submit-btn {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.05rem;
+  margin-top: 4px;
+}
+
+.reg-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Confirmation Panel */
+.reg-success-panel {
+  text-align: center;
+  padding: 16px 4px;
+}
+
+.reg-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 2rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.reg-success-panel h2 {
+  font-size: 1.65rem;
+  margin-bottom: 8px;
+}
+
+.reg-success-copy {
+  color: var(--color-on-surface-variant);
+  font-size: 0.98rem;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.reg-summary {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--border-radius-sm);
+  padding: 16px;
+  text-align: left;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.reg-summary div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+}
+
+.reg-summary dt {
+  color: var(--color-on-surface-variant);
+  font-weight: 500;
+}
+
+.reg-summary dd {
+  color: var(--color-on-surface);
+  font-weight: 700;
+  margin: 0;
+}
+
+.reg-reset-btn {
+  width: 100%;
+  min-height: 48px;
+}
+
+/* Footer */
+.reg-footer {
+  text-align: center;
+  padding: 20px 16px;
+  font-size: 0.85rem;
+  color: var(--color-on-surface-variant);
+  border-top: 1px solid rgba(21, 127, 146, 0.1);
+}
+
+.reg-footer a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Touch targets & Reduced Motion */
+@media (pointer: coarse) {
+  .reg-control {
+    min-height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reg-control,
+  .btn {
+    transition: none;
+  }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .reg-shell {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .reg-intro {
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .reg-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1.5rem;
+  }
+
+  .reg-perks {
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .reg-main {
+    padding: 28px 0 44px;
+  }
+
+  .reg-card {
+    padding: 24px 18px;
+    border-radius: var(--border-radius-md);
+  }
+
+  .reg-card-head h2 {
+    font-size: 1.25rem;
+  }
+
+  .reg-header-pill {
+    font-size: 0.72rem;
+    padding: 5px 10px;
+  }
+}

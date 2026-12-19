@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>New Customer Registration | Parchiwala</title>
+  <meta name="description" content="Register your Parchiwala product purchase and business details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="../logo_emblem.png">
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" href="../logo_emblem.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="registration.css">
+</head>
+
+<body class="reg-body">
+  <header class="reg-header">
+    <div class="reg-header-inner">
+      <div class="reg-brand">
+        <img src="../logo_emblem.png" alt="Parchiwala Emblem" class="reg-logo-icon" width="36" height="36">
+        <span class="reg-logo-text">Parchi<span>wala</span></span>
+      </div>
+      <span class="reg-header-pill">Customer Registration</span>
+    </div>
+  </header>
+
+  <main class="reg-main">
+    <div class="reg-shell">
+      <section class="reg-intro" aria-labelledby="reg-heading">
+        <span class="badge reg-badge">Product Onboarding</span>
+        <h1 id="reg-heading" class="reg-title">New Customer <span class="reg-highlight">Registration</span></h1>
+        <p class="reg-subtitle">
+          Complete this short form with your purchase and business details so our team can register your Parchiwala product and assist you faster.
+        </p>
+
+        <ul class="reg-perks" aria-label="Registration highlights">
+          <li>
+            <span class="reg-perk-icon" aria-hidden="true">✓</span>
+            <span><strong>Quick Setup:</strong> Takes less than 60 seconds to complete.</span>
+          </li>
+          <li>
+            <span class="reg-perk-icon" aria-hidden="true">✓</span>
+            <span><strong>Warranty &amp; Support:</strong> Links your purchase date for faster assistance.</span>
+          </li>
+          <li>
+            <span class="reg-perk-icon" aria-hidden="true">✓</span>
+            <span><strong>Direct WhatsApp Help:</strong> Reach our Pune team at <a href="tel:+918551010291">+91 8551010291</a>.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="reg-card" aria-labelledby="reg-form-heading">
+        <div class="reg-card-head">
+          <h2 id="reg-form-heading">Customer &amp; Purchase Details</h2>
+          <p><span class="reg-req-mark" aria-hidden="true">*</span> All fields are required</p>
+        </div>
+
+        <form
+          id="customer-registration-form"
+          class="reg-form"
+          action="https://docs.google.com/forms/d/e/1FAIpQLScoE6BWSqBERiPC40hA1mXIRh41E-g7PtWLJgZiIUOwq96qOQ/formResponse"
+          method="POST"
+          aria-labelledby="reg-form-heading"
+          novalidate
+        >
+          <input type="hidden" name="fvv" value="1">
+          <input type="hidden" name="pageHistory" value="0">
+
+          <!-- 1. Full Name -->
+          <div class="reg-field">
+            <label for="reg-full-name" class="reg-label">
+              Full Name <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="reg-full-name"
+              name="entry.1897513189"
+              class="reg-control"
+              placeholder="Enter customer full name"
+              autocomplete="name"
+              enterkeyhint="next"
+              maxlength="120"
+              aria-describedby="reg-full-name-error"
+              required
+            >
+            <p class="reg-error" id="reg-full-name-error" role="alert" hidden></p>
+          </div>
+
+          <!-- 2. WhatsApp Mobile number -->
+          <div class="reg-field">
+            <label for="reg-whatsapp" class="reg-label">
+              WhatsApp Mobile Number <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="tel"
+              id="reg-whatsapp"
+              name="entry.1467904377"
+              class="reg-control"
+              placeholder="e.g. 9876543210 or +91 9876543210"
+              autocomplete="tel"
+              inputmode="tel"
+              enterkeyhint="next"
+              maxlength="20"
+              aria-describedby="reg-whatsapp-hint reg-whatsapp-error"
+              required
+            >
+            <p class="reg-hint" id="reg-whatsapp-hint">Enter a valid 10-digit mobile number (with or without +91).</p>
+            <p class="reg-error" id="reg-whatsapp-error" role="alert" hidden></p>
+          </div>
+
+          <!-- 3. Address -->
+          <div class="reg-field">
+            <label for="reg-address" class="reg-label">
+              Address <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              id="reg-address"
+              name="entry.1650951666"
+              class="reg-control reg-textarea"
+              rows="3"
+              placeholder="Shop / Building, Street, Area, City, State &amp; PIN code"
+              autocomplete="street-address"
+              maxlength="500"
+              aria-describedby="reg-address-error"
+              required
+            ></textarea>
+            <p class="reg-error" id="reg-address-error" role="alert" hidden></p>
+          </div>
+
+          <!-- 4. Business Type -->
+          <div class="reg-field">
+            <label for="reg-business-type" class="reg-label">
+              Business Type <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <div class="reg-select-wrap">
+              <select
+                id="reg-business-type"
+                name="entry.1694234125"
+                class="reg-control reg-select"
+                aria-describedby="reg-business-type-error"
+                required
+              >
+                <option value="" disabled selected>Select business type</option>
+                <option value="Retail / Seller">Retail / Seller</option>
+                <option value="Cafe / Hotel / Restaurant / any Food seller">Cafe / Hotel / Restaurant / any Food seller</option>
+                <option value="Warehouse">Warehouse</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <p class="reg-error" id="reg-business-type-error" role="alert" hidden></p>
+          </div>
+
+          <!-- 5. Which Product you purchased -->
+          <div class="reg-field">
+            <label for="reg-product" class="reg-label">
+              Which Product You Purchased <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <div class="reg-select-wrap">
+              <select
+                id="reg-product"
+                name="entry.453387709"
+                class="reg-control reg-select"
+                aria-describedby="reg-product-error"
+                required
+              >
+                <option value="" disabled selected>Select purchased product</option>
+                <option value="Parchiwala Retail POS">Parchiwala Retail POS</option>
+                <option value="Parchiwala-WM">Parchiwala-WM</option>
+                <option value="Parchiwala-RM">Parchiwala-RM</option>
+              </select>
+            </div>
+            <p class="reg-error" id="reg-product-error" role="alert" hidden></p>
+          </div>
+
+          <!-- 6. Product Purchased Date -->
+          <div class="reg-field">
+            <label for="reg-purchase-date" class="reg-label">
+              Product Purchased Date <span class="reg-req-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="date"
+              id="reg-purchase-date"
+              name="purchase_date_display"
+              class="reg-control"
+              aria-describedby="reg-purchase-date-error"
+              required
+            >
+            <p class="reg-error" id="reg-purchase-date-error" role="alert" hidden></p>
+          </div>
+
+          <div class="reg-status" id="reg-form-status" role="status" aria-live="polite" hidden></div>
+
+          <button type="submit" class="btn btn-primary reg-submit-btn" id="reg-submit-btn">
+            Submit Registration
+          </button>
+        </form>
+
+        <!-- Confirmation Panel (shown after successful submit) -->
+        <div id="reg-success-panel" class="reg-success-panel" tabindex="-1" role="status" aria-live="polite" hidden>
+          <div class="reg-success-icon" aria-hidden="true">✓</div>
+          <h2>Registration Submitted!</h2>
+          <p class="reg-success-copy">
+            Thank you, <strong id="reg-confirm-name"></strong>. Your registration for
+            <strong id="reg-confirm-product"></strong> has been recorded successfully.
+          </p>
+          <dl class="reg-summary">
+            <div>
+              <dt>WhatsApp</dt>
+              <dd id="reg-confirm-phone"></dd>
+            </div>
+            <div>
+              <dt>Business Type</dt>
+              <dd id="reg-confirm-business"></dd>
+            </div>
+            <div>
+              <dt>Purchase Date</dt>
+              <dd id="reg-confirm-date"></dd>
+            </div>
+          </dl>
+          <button type="button" class="btn btn-secondary reg-reset-btn" id="reg-reset-btn">
+            Register Another Customer
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="reg-footer">
+    <p>&copy; 2026 Parchiwala Systems. All rights reserved. Need help? <a href="mailto:support@parchiwala.com">support@parchiwala.com</a></p>
+  </footer>
+
+  <script src="registration.js"></script>
+</body>
+
+</html>
